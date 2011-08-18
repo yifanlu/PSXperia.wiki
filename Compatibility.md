@@ -1,0 +1,22 @@
+This is a list of games converted with PSXperia and their playability.
+
+## Format
+**Game Name**: Try to keep the list alphabetized using the game name
+
+**Title ID**: Find it here: http://www.sonyindex.com/, make sure you choose the right region. You can also have the same game name but different title ids if they're ripped from different regions.
+
+**Source APK**: The APK you used in PSXperia to extract the data. Include the game name and it's region. Like so: Cool Boarders 2 EUR or Crash Bandicoot USA.
+
+**Status**: "Perfect" means no major glitches or slowdowns. "Playable" means you can play through the game, but with some annoyance (graphical or sound glitches for example). "Broken" means you can't play the game. Try to give a detailed reason in the Notes section.
+
+**Notes**: Anything you want to say such as a specific area that is broken, or advice on better compatibility (for example, turn on software rendering).
+
+## List
+<table>
+  <tr><th>Game Name</th><th>Title ID</th><th>Source APK</th><th>Status</th><th>Notes</th></tr>
+  <tr><td>Crash Bandicoot 2</td><td>SCUS-94154</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+  <tr><td>Crash Bandicoot 3</td><td>SCUS-94244</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+  <tr><td>Crash Team Racing</td><td>SCUS-94426</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches in intro and menu</td></tr>
+  <tr><td>Crash Bash</td><td>SCUS-94570</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+  <tr><td>Final Fantasy VII</td><td>SCUS-94163</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering</td></tr>
+</table>
