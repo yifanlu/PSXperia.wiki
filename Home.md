@@ -14,6 +14,7 @@ For successive conversions, all you need to do is follow steps 6-8.
 
 ## Settings Guidelines
 When converting, you have the option to set the game name, description, icon, etc. Here are some of the things you need to know. (should = recommended, must = required)
+
 * Icon **must** be a PNG file and **should** be 170x170. This will also be the image that shows up in the Playstation Pocket app.
 
 * Title ID **must only** contain alphanumeric (A-Z, 0-9) characters and underscores (_).
@@ -26,6 +27,7 @@ When converting, you have the option to set the game name, description, icon, et
 
 ## Common Mistakes
 Before filing a bug report, check to see if you're making a common mistake.
+
 * Not following the settings guidelines above. To test, convert your image with all settings on default (titleid, name, description, etc). If it works, that means there is something wrong with your settings.
 
 * Not having Java installed or in your system's PATH variable. Open up a command line or terminal window and type in "java". If you get an error about command not found or recognized, you need to install Java. If Java is installed, make sure Java's bin folder is in your system's PATH environmental variable (Google).
