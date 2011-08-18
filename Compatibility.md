@@ -14,6 +14,7 @@ This is a list of games converted with PSXperia and their playability.
 ## List
 <table>
   <tr><th>Game Name</th><th>Title ID</th><th>Source APK</th><th>Status</th><th>Notes</th></tr>
+  <tr><td>Castlevania - Symphony of the Night</td><td>SLUS-00067</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Main character is blacked out as is the health meter</td></tr>
   <tr><td>Crash Bandicoot 2</td><td>SCUS-94154</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bandicoot 3</td><td>SCUS-94244</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Team Racing</td><td>SCUS-94426</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches in intro and menu</td></tr>
