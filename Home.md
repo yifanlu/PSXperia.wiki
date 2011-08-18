@@ -31,3 +31,6 @@ Before filing a bug report, check to see if you're making a common mistake.
 * Not having Java installed or in your system's PATH variable. Open up a command line or terminal window and type in "java". If you get an error about command not found or recognized, you need to install Java. If Java is installed, make sure Java's bin folder is in your system's PATH environmental variable (Google).
 
 * Not enabling "Unknown Sources" on your Android phone. (Google it).
+
+## Compatibility
+For a compatibility list, check the [[Compatibility]] page. If you're having major graphical glitches, try the [[Software Rendering]] hack.
