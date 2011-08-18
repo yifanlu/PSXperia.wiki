@@ -19,4 +19,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Crash Team Racing</td><td>SCUS-94426</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches in intro and menu</td></tr>
   <tr><td>Crash Bash</td><td>SCUS-94570</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Final Fantasy VII</td><td>SCUS-94163</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering</td></tr>
+  <tr><td>Hot Wheels: Extreme Racing</td><td>SLUS-01293</td><td>Crash Bandicoot EU</td><td>Playable</td><td></td></tr>
+  <tr><td>Disney's Hercules</td><td>SCES-00891</td><td>Crash Bandicoot EU</td><td>Playable</td><td></td></tr>
+  <tr><td>Mortal Kombat 4</td><td>SLUS-00605</td><td>Crash Bandicoot EU</td><td>Playable</td><td></td></tr>
 </table>
