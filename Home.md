@@ -1,1 +1,33 @@
-Welcome to the PSXperia wiki!
+PSXperia is a tool that will take a PSX image that you legally own and convert it to be playable on the Xperia Play with the emulator extracted from Sony's PSX games found preinstalled on the Play or bought from the marketplace (not yet).
+
+## First Time Usage Guide
+1. Make sure you have [Java runtime environment](http://www.java.com/en/download/) installed (JDK is also fine). 
+2. Download the latest binary release from the [Downloads section](https://github.com/yifanlu/PSXperia/downloads). The top-most entry is the newest release.
+3. Extract it and open up "PSXperiaTool.jar". If your computer does not recognize .jar files, try opening up "psxperiatool-windows.bat" (Windows) or "psxperiatool" (Linux/OSX).
+4. Accept the usage agreement, and choose the "Extract" tab.
+5. Follow the direction on screen to locate the necessary files and press "Extract".
+6. Now, you may open the "Convert" tab, choose the directory you extracted the data to in the previous step,  the ISO you wish to convert, and the directory to output the converted files to.
+7. You may also change the settings and icon (see guidelines below). Now press convert and wait.
+8. Once the process is done, you can go to the output directory and install the APK file onto your phone. Then you must copy the contents of the "data" folder to "Android/data" on your phone's SD card.
+
+For successive conversions, all you need to do is follow steps 6-8.
+
+## Settings Guidelines
+When converting, you have the option to set the game name, description, icon, etc. Here are some of the things you need to know. (should = recommended, must = required)
+* Icon **must** be a PNG file and **should** be 170x170. This will also be the image that shows up in the Playstation Pocket app.
+
+* Title ID **must only** contain alphanumeric (A-Z, 0-9) characters and underscores (_).
+
+* All other text fields should only be in english (no accented letters or symbols like ® or ™) and **should** not contain symbols (quotes, exclamation marks, etc)
+
+* Store type and parental rating so far does nothing noticeable, so you may leave them as it is.
+
+* Analog mode is the equivalent of pressing the square "Analog" button on the DualShock controller, which makes the red light turn on. In other words, it doesn't work with all games. In addition, you need to set the analog controls in the controller menu in game.
+
+## Common Mistakes
+Before filing a bug report, check to see if you're making a common mistake.
+* Not following the settings guidelines above. To test, convert your image with all settings on default (titleid, name, description, etc). If it works, that means there is something wrong with your settings.
+
+* Not having Java installed or in your system's PATH variable. Open up a command line or terminal window and type in "java". If you get an error about command not found or recognized, you need to install Java. If Java is installed, make sure Java's bin folder is in your system's PATH environmental variable (Google).
+
+* Not enabling "Unknown Sources" on your Android phone. (Google it).
