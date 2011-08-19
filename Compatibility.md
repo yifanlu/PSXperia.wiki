@@ -25,6 +25,8 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Mortal Kombat 4</td><td>SLUS-00605</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Need For Speed: Porche Unleashed</td><td>SLUS-01104</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Minor Glitches when going screen to screen</td></tr>
   <tr><td>Persona 2 - Tsumi(Sin)</td><td>SLPS-02100</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+  <tr><td>Spyro 2: Ripto's Rage</td><td>SCUS-94425
+</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>No more portal freeze/locks</td></tr>
   <tr><td>Super Robot Wars Alpha Gaiden(eng)</td><td>SLPS-03147</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches during attack animations</td></tr>
   
 </table>
