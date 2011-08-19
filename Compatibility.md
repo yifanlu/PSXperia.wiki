@@ -31,5 +31,6 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Spyro 2: Ripto's Rage</td><td>SCUS-94425
 </td><td>Crash Bandicoot USA</td><td>Perfect</td><td>No more portal freeze/locks</td></tr>
   <tr><td>Super Robot Wars Alpha Gaiden(eng)</td><td>SLPS-03147</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches during attack animations</td></tr>
+<tr><td>Final Fantasy VIII (NTSC)</td><td>NCXA00000_1</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes</td></tr>
   
 </table>
