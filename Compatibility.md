@@ -18,9 +18,12 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Castlevania - Symphony of the Night</td><td>SLUS-00067</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Main character is blacked out as is the health meter</td></tr>
   <tr><td>Crash Bandicoot 2</td><td>SCUS-94154</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bandicoot 3</td><td>SCUS-94244</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
-  <tr><td>Crash Team Racing</td><td>SCUS-94426</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches in intro and menu</td></tr>
- <tr><td>Disney's Hercules</td><td>SCES-00891</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bash</td><td>SCUS-94570</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+  <tr><td>Crash Team Racing</td><td>SCUS-94426</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches in intro and menu</td></tr>
+  <tr><td>Diablo</td><td>SLUS-00619</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
+ <tr><td>Disney's Hercules</td><td>SCES-00891</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+  <tr><td>Einhänder</td><td>SCUS-94243</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+  <tr><td>Final Doom</td><td>SLUS-00331</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Locks up at loading screen</td></tr>
   <tr><td>Final Fantasy VII</td><td>SCUS-94163</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering</td></tr>
 <tr><td>Final Fantasy VIII (NTSC-U)</td><td>SLUS-00892</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td></tr>
   <tr><td>Harry Potter and the Sorcerer's Stone
@@ -31,8 +34,14 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Metal Slug X</td><td>SLUS-01212</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Need For Speed: Porche Unleashed</td><td>SLUS-01104</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Minor Glitches when going screen to screen</td></tr>
   <tr><td>Persona 2 - Tsumi(Sin)</td><td>SLPS-02100</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+  <tr><td>Pong: The Next Level</td><td>SLUS-00889</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+  <tr><td>PoyPoy</td><td>SLUS-00486</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+  <tr><td>R-Type Delta</td><td>SLUS-00877</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+  <tr><td>Raystorm</td><td>SLUS-00482</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Spyro 2: Ripto's Rage</td><td>SCUS-94425
 </td><td>Crash Bandicoot USA</td><td>Perfect</td><td>No more portal freeze/locks</td></tr>
+  <tr><td>Star Wars: Dark Forces</td><td>SLUS-00297</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Super Robot Wars Alpha Gaiden(eng)</td><td>SLPS-03147</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches during attack animations</td></tr>
+  <tr><td>Warcraft II: The Dark Saga</td><td>SLUS-00480</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   
 </table>
