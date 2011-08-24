@@ -37,6 +37,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Pong: The Next Level</td><td>SLUS-00889</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>PoyPoy</td><td>SLUS-00486</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>R-Type Delta</td><td>SLUS-00877</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+  <tr><td>Rayman</td><td>SLES-00049</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Extremely slow in introduction. Once the game has started it runs fine.</td></tr>
   <tr><td>Raystorm</td><td>SLUS-00482</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Spyro 2: Ripto's Rage</td><td>SCUS-94425
 </td><td>Crash Bandicoot USA</td><td>Perfect</td><td>No more portal freeze/locks</td></tr>
