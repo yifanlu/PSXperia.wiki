@@ -40,6 +40,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>R-Type Delta</td><td>SLUS-00877</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Rayman</td><td>SLES-00049</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Extremely slow in introduction. Once the game has started it runs fine.</td></tr>
   <tr><td>Raystorm</td><td>SLUS-00482</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+  <tr><td>Resident Evil Director's Cut [Dual Shock Edition]</td><td>SLUS-00747</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering. Can use hardware rendering with some graphic glitches</td></tr>
   <tr><td>Spyro 2: Ripto's Rage</td><td>SCUS-94425
 </td><td>Crash Bandicoot USA</td><td>Perfect</td><td>No more portal freeze/locks</td></tr>
   <tr><td>Star Wars: Dark Forces</td><td>SLUS-00297</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
