@@ -50,6 +50,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Star Wars: Dark Forces</td><td>SLUS-00297</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Super Robot Wars Alpha Gaiden(eng)</td><td>SLPS-03147</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches during attack animations</td></tr>
   <tr><td>Tekken 3</td><td>SLUS-00402</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use hardware rendering for hi-res models and graphics. Minor graphic glitches in character selection screen. Press start to skip ending credits or else game will hang up.</td></tr>
+  <tr><td>Vagrant Story</td><td>SLES-02754</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>
   <tr><td>Warcraft II: The Dark Saga</td><td>SLUS-00480</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   
 </table>
