@@ -28,7 +28,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Final Fantasy VIII (NTSC-U)</td><td>SLUS-00892</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td></tr>
   <tr><td>Final Fantasy Tactics</td><td>SCUS-94221</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Harry Potter and the Chamber of Secrets
-</td><td>SLUS-01415
+</td><td>SLES-03972
 </td><td>Crash Bandicoot USA</td><td>Broken</td><td>Freezes during intro scene</td></tr>
   <tr><td>Harry Potter and the Sorcerer's Stone
 </td><td>SLUS-01415
