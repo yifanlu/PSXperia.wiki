@@ -22,6 +22,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Crash Team Racing</td><td>SCUS-94426</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches in intro and menu</td></tr>
   <tr><td>Diablo</td><td>SLUS-00619</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
  <tr><td>Disney's Hercules</td><td>SCES-00891</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+  <tr><td>Driver</td><td>SLES-01816</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>  
   <tr><td>Einhänder</td><td>SCUS-94243</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Final Doom</td><td>SLUS-00331</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Locks up at loading screen</td></tr>
   <tr><td>Final Fantasy VII</td><td>SCUS-94163</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering</td></tr>
