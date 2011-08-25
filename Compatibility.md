@@ -27,9 +27,12 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Final Fantasy VII</td><td>SCUS-94163</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering</td></tr>
 <tr><td>Final Fantasy VIII (NTSC-U)</td><td>SLUS-00892</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td></tr>
   <tr><td>Final Fantasy Tactics</td><td>SCUS-94221</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
-  <tr><td>Harry Potter and the Sorcerer's Stone
+  <tr><td>Harry Potter and the Chamber of Secrets
 </td><td>SLUS-01415
 </td><td>Crash Bandicoot USA</td><td>Broken</td><td>Freezes during intro scene</td></tr>
+  <tr><td>Harry Potter and the Sorcerer's Stone
+</td><td>SLUS-01415
+</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Also freezes during intro scene</td></tr>
   <tr><td>Hot Wheels: Extreme Racing</td><td>SLUS-01293</td><td>Crash Bandicoot EU</td><td>Playable</td><td></td></tr>
   <tr><td>Mortal Kombat 4</td><td>SLUS-00605</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Metal Slug X</td><td>SLUS-01212</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
