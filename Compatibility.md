@@ -46,6 +46,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Micro Maniacs</td><td>SLES-01921</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Mr Driller</td><td>SLES-02771</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Need For Speed: Porche Unleashed</td><td>SLUS-01104</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Minor Glitches when going screen to screen</td></tr>
+<tr><td>PaRappa The Rapper</td><td>SLPS-00743</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Persona 2 - Tsumi(Sin)</td><td>SLPS-02100</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Pong: The Next Level</td><td>SLUS-00889</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>PoyPoy</td><td>SLUS-00486</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
