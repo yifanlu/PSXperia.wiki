@@ -41,7 +41,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Hydro Thunder</td><td>SLES-02337</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Italian Job</td><td>SLES-03489</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past the first loading screen</td></tr>
   <tr><td>Jade Cocoon: The Legend of Tamamayu</td><td>SLES-02201</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some corruption on videos. Use software rendering</td></tr>
-<tr><td>Lunar: Silver Star Story Complete</td><td>SLUS-00628</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+<tr><td>Lunar: Silver Star Story Complete</td><td>SLUS-00628</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Mortal Kombat 4</td><td>SLUS-00605</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Metal Slug X</td><td>SLUS-01212</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Micro Maniacs</td><td>SLES-01921</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
