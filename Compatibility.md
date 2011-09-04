@@ -33,7 +33,9 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Final Fantasy VIII (NTSC-U)</td><td>SLUS-00892</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td></tr>
   <tr><td>Final Fantasy Tactics</td><td>SCUS-94221</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr> 
   <tr><td>Fire Pro Wrestling G</td><td>SLPS-02065</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering to avoid minor graphical glitches.</td></tr>
+<tr><td>Gran Turismo (Simulation Disc)</td><td>SLES-02380</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>So Addictive!</td></tr>
 <tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past first loading screen</td></tr>
+<tr><td>Grand Theft Auto 2</td><td>SLES-01404</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Harry Potter and the Chamber of Secrets</td><td>SLES-03972</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Freezes during intro scene</td></tr>
   <tr><td>Harry Potter and the Sorcerer's Stone</td><td>SLUS-01415</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Also freezes during intro scene</td></tr>
 <tr><td>Hogs of War</td><td>SLES-01041</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
@@ -49,6 +51,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Need For Speed: Porche Unleashed</td><td>SLUS-01104</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Minor Glitches when going screen to screen</td></tr>
 <tr><td>PaRappa The Rapper</td><td>SLPS-00743</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Persona 2 - Tsumi(Sin)</td><td>SLPS-02100</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+<tr><td>Pocket Fighter</td><td>SLES-00653</td><td>Crash Bandicoot EU</td><td>Playable</td><td>flickering screens during battles</td></tr>
   <tr><td>Pong: The Next Level</td><td>SLUS-00889</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>PoyPoy</td><td>SLUS-00486</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>R-Type Delta</td><td>SLUS-00877</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
