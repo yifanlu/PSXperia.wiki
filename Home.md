@@ -28,11 +28,15 @@ When converting, you have the option to set the game name, description, icon, et
 ## Common Mistakes
 Before filing a bug report, check to see if you're making a common mistake.
 
+* Are you going to complain about the convert/extract tabs not working even after you checked all the boxes? I would be a better reader if I were you. If you don't read, I won't allow you to use the program. Simple as that.
+
 * Not following the settings guidelines above. To test, convert your image with all settings on default (titleid, name, description, etc). If it works, that means there is something wrong with your settings.
 
 * Not having Java installed or in your system's PATH variable. Open up a command line or terminal window and type in "java". If you get an error about command not found or recognized, you need to install Java. If Java is installed, make sure Java's bin folder is in your system's PATH environmental variable (Google).
 
 * Not enabling "Unknown Sources" on your Android phone. (Google it).
+
+* Incorrectly ripping the PSX image. Try loading the ISO/BIN file into a PC PSX emulator like ePSXe or, if you have it, FPSE on the Android. If it doesn't work, you need to re-rip it, preferably with a different software.
 
 ## Compatibility
 For a compatibility list, check the [[Compatibility]] page. If you're having major graphical glitches, try the [[Software Rendering]] hack.
