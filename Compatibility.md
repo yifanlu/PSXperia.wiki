@@ -38,7 +38,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Grand Theft Auto 2</td><td>SLES-01404</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Harry Potter and the Chamber of Secrets</td><td>SLES-03972</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Freezes during intro scene</td></tr>
   <tr><td>Harry Potter and the Sorcerer's Stone</td><td>SLUS-01415</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Also freezes during intro scene</td></tr>
-<tr><td>Harvest Moon Back to Nature</td><td>SLUS-01115</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Some video glitches. Use software Rendering</td></tr>
+<tr><td>Harvest Moon Back to Nature</td><td>SLUS-01115</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some video glitches. Use software Rendering</td></tr>
 <tr><td>Hogs of War</td><td>SLES-01041</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Hot Wheels: Extreme Racing</td><td>SLUS-01293</td><td>Crash Bandicoot EU</td><td>Playable</td><td></td></tr>
 <tr><td>Hydro Thunder</td><td>SLES-02337</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
