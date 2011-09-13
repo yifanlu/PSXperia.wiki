@@ -15,6 +15,7 @@ This is a list of games converted with PSXperia and their playability.
 <table>
   <tr><th>Game Name</th><th>Title ID</th><th>Source APK</th><th>Status</th><th>Notes</th></tr>
   <tr><td>Ace Combat 2</td><td>SCES-00699</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software rendering</td></tr>
+<tr><td>Alundra</td><td>SLES-01256</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Graphical glitches in message boxes and sometimes during the game itself, seems to work perfectly using sw rendering
 <tr><td>Anna Kournikova's Smash Court Tennis</td><td>SLES-01833</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Game is fine the characters are pixelated unplayable with SW</td></tr>
 <tr><td>Breath of Fire 3</td><td>SLUS-00422</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Screen blacks out on random frames during character movement.</td></tr>
   <tr><td>Castlevania - Symphony of the Night</td><td>SLUS-00067</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Main character is blacked out as is the health meter</td></tr>
@@ -46,6 +47,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Jade Cocoon: The Legend of Tamamayu</td><td>SLES-02201</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some corruption on videos. Use software rendering</td></tr>
 <tr><td>Lunar: Silver Star Story Complete</td><td>SLUS-00628</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Mortal Kombat 4</td><td>SLUS-00605</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+<tr><td>Megaman Legends</td><td>SLES-01485</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Graphical glitches causing a flickering screen, works perfect with SW Rendering</td></tr>
 <tr><td>Metal Slug X</td><td>SLUS-01212</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Micro Maniacs</td><td>SLES-01921</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Mr Driller</td><td>SLES-02771</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
@@ -68,6 +70,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Suikoden II</td><td>SLUS-00958</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Super Robot Wars Alpha Gaiden(eng)</td><td>SLPS-03147</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches during attack animations</td></tr>
   <tr><td>Tekken 3</td><td>SLUS-00402</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use hardware rendering for hi-res models and graphics. Minor graphic glitches in character selection screen. Press start to skip ending credits or else game will hang up.</td></tr>
+<tr><td>Tombi!</td><td>SCES-01330</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Um Jammer Lammy</td><td>SLES-01753</td><td>Crash Bandicoot EU</td><td>Playable</td><td>few glitched screens but playable</td></tr>
   <tr><td>Vagrant Story</td><td>SLES-02754</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>
   <tr><td>Warcraft II: The Dark Saga</td><td>SLUS-00480</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
