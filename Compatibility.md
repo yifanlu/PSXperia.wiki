@@ -27,6 +27,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Bust-A-Groove 2</td><td>SLUS-01159</td><td>Crash Bandicoot USA</td><td>Perfect</td></tr></td></tr>
 <tr><td>Buster Bros. Collection</td><td>SLUS-00208</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use Software Rendering. No Music. Slight graphical glitches.
   <tr><td>Castlevania - Symphony of the Night</td><td>SLUS-00067</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Main character is blacked out as is the health meter</td></tr>
+<tr><td>Clock Tower</td><td>SLUS-00539</td><td>Clock Tower USA</td><td>Perfect</td><td></td>Perfect enough to play worry free. Sound little lacks in some parts</tr>
   <tr><td>Crash Bandicoot 2</td><td>SCUS-94154</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bandicoot 3</td><td>SCUS-94244</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bash</td><td>SCUS-94570</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
