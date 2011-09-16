@@ -16,8 +16,16 @@ This is a list of games converted with PSXperia and their playability.
   <tr><th>Game Name</th><th>Title ID</th><th>Source APK</th><th>Status</th><th>Notes</th></tr>
   <tr><td>Ace Combat 2</td><td>SCES-00699</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software rendering</td></tr>
 <tr><td>Alundra</td><td>SLES-01256</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Graphical glitches in message boxes and sometimes during the game itself, seems to work perfectly using sw rendering
+<tr><td>Alundra 2 - A New Legend Begins</td><td>SLUS-01017</td><td>Crash Bandicoot USA</td><td>Perfect</td></tr></td></tr>
 <tr><td>Anna Kournikova's Smash Court Tennis</td><td>SLES-01833</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Game is fine the characters are pixelated unplayable with SW</td></tr>
-<tr><td>Breath of Fire 3</td><td>SLUS-00422</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Screen blacks out on random frames during character movement.</td></tr>
+<tr><td>Arc the Lad</td><td>SLUS-01224</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
+<tr><td>Arc the Lad II</td><td>SLUS-01252</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
+<tr><td>Bloody Roar II</td><td>SCUS-94424</td><td>Crash Bandicoot USA</td><td>Broken</td><td>No models with out Software Rending.  Runs very slow with software rendering.  (Frame Skip tried, still to slow to be playable)
+<tr><td>Breath of Fire III</td><td>SLUS-00422</td><td>Crash Bandicoot USA</td><td>Playble</td><td>Screen blacks out on random frames during character movement. (Runs perfect with Software Rendering.)</td></tr>
+<tr><td>Breath of Fire IV</td><td>SLUS-01324</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering
+<tr><td>Bust-A-Groove</td><td>SCUS-94263</td><td>Crash Bandicoot USA</td><td>Perfect</td></tr></td></tr>
+<tr><td>Bust-A-Groove 2</td><td>SLUS-01159</td><td>Crash Bandicoot USA</td><td>Perfect</td></tr></td></tr>
+<tr><td>Buster Bros. Collection</td><td>SLUS-00208</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use Software Rendering. No Music. Slight graphical glitches.
   <tr><td>Castlevania - Symphony of the Night</td><td>SLUS-00067</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Main character is blacked out as is the health meter</td></tr>
   <tr><td>Crash Bandicoot 2</td><td>SCUS-94154</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bandicoot 3</td><td>SCUS-94244</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
@@ -34,9 +42,12 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Final Fantasy VIII (NTSC-U)</td><td>SLUS-00892</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td></tr>
   <tr><td>Final Fantasy Tactics</td><td>SCUS-94221</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr> 
   <tr><td>Fire Pro Wrestling G</td><td>SLPS-02065</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering to avoid minor graphical glitches.</td></tr>
+<tr><td>Gex</td><td>SLUS-00042</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
 <tr><td>Gran Turismo (Simulation Disc)</td><td>SLES-02380</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>So Addictive!</td></tr>
 <tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past first loading screen</td></tr>
 <tr><td>Grand Theft Auto 2</td><td>SLES-01404</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+<tr><td>Gundam Battle Assault</td><td>SLUS-01226</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Very slight graphical glitches.
+<tr><td>Gundam Battle Assault 2</td><td>SLUS-01418</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Very slight graphical glitches.
   <tr><td>Harry Potter and the Chamber of Secrets</td><td>SLES-03972</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Freezes during intro scene</td></tr>
   <tr><td>Harry Potter and the Sorcerer's Stone</td><td>SLUS-01415</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Also freezes during intro scene</td></tr>
 <tr><td>Harvest Moon Back to Nature</td><td>SLUS-01115</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some video glitches. Use software Rendering</td></tr>
@@ -45,9 +56,16 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Hydro Thunder</td><td>SLES-02337</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Italian Job</td><td>SLES-03489</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past the first loading screen</td></tr>
   <tr><td>Jade Cocoon: The Legend of Tamamayu</td><td>SLES-02201</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some corruption on videos. Use software rendering</td></tr>
+<tr><td>Jumping Flash!</td><td>SCUS-94103</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
+<tr><td>Jumping Flash! 2</td><td>SCUS-94108</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering. Some slight graphical errors.</td></tr>
 <tr><td>Lunar: Silver Star Story Complete</td><td>SLUS-00628</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Mortal Kombat 4</td><td>SLUS-00605</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+<tr><td>MegaMan 8</td><td>SLUS-00453</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
 <tr><td>Megaman Legends</td><td>SLES-01485</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Graphical glitches causing a flickering screen, works perfect with SW Rendering</td></tr>
+<tr><td>MegaMan Legends 2</td><td>SLUS-01140</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
+<tr><td>MegaMan X4</td><td>SLUS-00561</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
+<tr><td>MegaMan X5</td><td>SLUS-01334</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
+<tr><td>MegaMan X6</td><td>SLUS-01395</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
 <tr><td>Metal Slug X</td><td>SLUS-01212</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Micro Maniacs</td><td>SLES-01921</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Mr Driller</td><td>SLES-02771</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
@@ -64,6 +82,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Ridge Racer 4</td><td>SCES-01706</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>
 <tr><td>Sheep Dog 'N' Wolf</td><td>SLES-02895</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Speedball 2100</td><td>SLES-02782</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+<tr><td>Spider - The Video Game</td><td>SLUS-00230</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
   <tr><td>Spyro 2: Ripto's Rage</td><td>SCUS-94425
 </td><td>Crash Bandicoot USA</td><td>Perfect</td><td>No more portal freeze/locks</td></tr>
   <tr><td>Star Wars: Dark Forces</td><td>SLUS-00297</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
@@ -71,8 +90,12 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Super Robot Wars Alpha Gaiden(eng)</td><td>SLPS-03147</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches during attack animations</td></tr>
   <tr><td>Tekken 3</td><td>SLUS-00402</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use hardware rendering for hi-res models and graphics. Minor graphic glitches in character selection screen. Press start to skip ending credits or else game will hang up.</td></tr>
 <tr><td>Tombi!</td><td>SCES-01330</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+<tr><td>Tomba!</td><td>SCUS-94236</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+<tr><td>Tomba! 2 - The Evil Swine Returns</td><td>SCUS-94454</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Um Jammer Lammy</td><td>SLES-01753</td><td>Crash Bandicoot EU</td><td>Playable</td><td>few glitched screens but playable</td></tr>
   <tr><td>Vagrant Story</td><td>SLES-02754</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>
   <tr><td>Warcraft II: The Dark Saga</td><td>SLUS-00480</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
-  
+<tr><td>Wipeout</td><td>SCUS-94301</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Does not get past loading screen.</td></tr>
+<tr><td>Wipeout 3</td><td>SLUS-00865</td><td>Crash Bandicoot USA</td><td>Playble</td><td>No Music</td></tr>
+<tr><td>Wipeout XL</td><td>SCUS-94351</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Does not get past loading screen.</td></tr>
 </table>
