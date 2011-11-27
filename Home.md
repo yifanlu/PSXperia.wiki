@@ -38,5 +38,12 @@ Before filing a bug report, check to see if you're making a common mistake.
 
 * Incorrectly ripping the PSX image. Try loading the ISO/BIN file into a PC PSX emulator like ePSXe or, if you have it, FPSE on the Android. If it doesn't work, you need to re-rip it, preferably with a different software.
 
+## Filing a bug report
+
+Please note that errors with compatibility cannot be fixed (glitches in game, freezes in game, etc). What can be fixed are errors in converting and errors running the game. Before you submit a new ticket, read the [closed issues](https://github.com/yifanlu/PSXperia/issues?state=close) to see if your problem is a non-issue (a problem on your part). If not, read the [open issues](https://github.com/yifanlu/PSXperia/issues?state=open) and see if your issue is already submitted. Also read the common mistakes section above to see if your problem is listed there. If so, comment and let us know that you are experiencing the problem too. If your problem is not a non-issue and it is not already submitted, you should [open a new issue](https://github.com/yifanlu/PSXperia/issues/new). You must be detailed in describing your problem or we cannot fix it. First, include the operating system that you're using to convert the game and the version of Android (Android version, name of the ROM, and the name of the kernel) that you're trying to load it on. Next, include the name of the game and any revalent information. Finally (**this is EXTREMELY important**), you MUST include all revalent logs. This means "psxperia.log", which is found in the same folder you extracted PSXPeria to AND Android's logcat (Google it) if the problem has to do with running the game. **Issues opened without a log pasted in or attached will be closed.**
+
+## "This APK is not supported."
+Did you get "This APK is not supported." when trying to extract your Crash Bandicoot APK? If so, you have a version of Crash Bandicoot that is currently unsupported. If you get this, try using another version (for legal reasons, I cannot provide you with this, so you have to find it yourself). You can also [open a ticket](https://github.com/yifanlu/PSXperia/issues). Be sure to include the log file (psxperia.log) and message me a copy of the APK.
+
 ## Compatibility
 For a compatibility list, check the [[Compatibility]] page. If you're having major graphical glitches, try the [[Software Rendering]] hack.
