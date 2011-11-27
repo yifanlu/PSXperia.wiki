@@ -4,11 +4,12 @@ PSXperia is a tool that will take a PSX image that you legally own and convert i
 1. Make sure you have [Java runtime environment](http://www.java.com/en/download/) installed (JDK is also fine). 
 2. Download the latest binary release from the [Downloads section](https://github.com/yifanlu/PSXperia/downloads). The top-most entry is the newest release.
 3. Extract it and open up "PSXperiaTool.jar". If your computer does not recognize .jar files, try opening up "psxperiatool-windows.bat" (Windows) or "psxperiatool" (Linux/OSX).
-4. Accept the usage agreement, and choose the "Extract" tab.
-5. Follow the direction on screen to locate the necessary files and press "Extract".
-6. Now, you may open the "Convert" tab, choose the directory you extracted the data to in the previous step,  the ISO you wish to convert, and the directory to output the converted files to.
-7. You may also change the settings and icon (see guidelines below). Now press convert and wait.
-8. Once the process is done, you can go to the output directory and install the APK file onto your phone. Then you must copy the contents of the "data" folder to "Android/data" on your phone's SD card.
+4. Read the information box (this is important).
+5. Accept the usage agreement, and choose the "Extract" tab.
+6. Follow the direction on screen to locate the necessary files and press "Extract".
+7. Now, you may open the "Convert" tab, choose the directory you extracted the data to in the previous step,  the ISO you wish to convert, and the directory to output the converted files to.
+8. You may also change the settings and icon (see guidelines below). Now press convert and wait.
+9. Once the process is done, you can go to the output directory and install the APK file onto your phone. Then you must copy the contents of the "data" folder to "Android/data" on your phone's SD card.
 
 For successive conversions, all you need to do is follow steps 6-8.
 
