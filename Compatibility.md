@@ -82,6 +82,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Rayman</td><td>SLES-00049</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Extremely slow in introduction. Once the game has started it runs fine.</td></tr>
   <tr><td>Raystorm</td><td>SLUS-00482</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Resident Evil Director's Cut [Dual Shock Edition]</td><td>SLUS-00747</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering. Can use hardware rendering with some graphic glitches</td></tr>
+<tr><td>Resident Evil 2 Disc 1</td><td>SLES-00972</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Ridge Racer 4</td><td>SCES-01706</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>
 <tr><td>Sheep Dog 'N' Wolf</td><td>SLES-02895</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Speedball 2100</td><td>SLES-02782</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
