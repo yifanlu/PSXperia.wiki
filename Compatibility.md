@@ -99,6 +99,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Tombi!</td><td>SCES-01330</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Tomba!</td><td>SCUS-94236</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Tomba! 2 - The Evil Swine Returns</td><td>SCUS-94454</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+<tr><td>Twisted Metal 2</td><td>SCUS-94306</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Um Jammer Lammy</td><td>SLES-01753</td><td>Crash Bandicoot EU</td><td>Playable</td><td>few glitched screens but playable</td></tr>
   <tr><td>Vagrant Story</td><td>SLES-02754</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>
   <tr><td>Warcraft II: The Dark Saga</td><td>SLUS-00480</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
