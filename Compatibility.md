@@ -57,6 +57,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Hogs of War</td><td>SLES-01041</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Hot Wheels: Extreme Racing</td><td>SLUS-01293</td><td>Crash Bandicoot EU</td><td>Playable</td><td></td></tr>
 <tr><td>Hydro Thunder</td><td>SLES-02337</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+<tr><td>In The Hunt</td><td>SLUS00172</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Italian Job</td><td>SLES-03489</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past the first loading screen</td></tr>
   <tr><td>Jade Cocoon: The Legend of Tamamayu</td><td>SLES-02201</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some corruption on videos. Use software rendering</td></tr>
 <tr><td>Jumping Flash!</td><td>SCUS-94103</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
