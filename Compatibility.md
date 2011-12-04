@@ -39,6 +39,7 @@ This is a list of games converted with PSXperia and their playability.
  <tr><td>Disney's Hercules</td><td>SCES-00891</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Driver</td><td>SLES-01816</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>  
   <tr><td>Einhänder</td><td>SCUS-94243</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+<tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr> 
   <tr><td>Final Doom</td><td>SLUS-00331</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Locks up at loading screen</td></tr>
   <tr><td>Final Fantasy VII</td><td>SCUS-94163</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering</td></tr>
 <tr><td>Final Fantasy VIII (NTSC-U)</td><td>SLUS-00892</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td></tr>
