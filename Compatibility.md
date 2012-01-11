@@ -92,7 +92,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Resident Evil 2 Disc 1</td><td>SLES-00972</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Ridge Racer 4</td><td>SCES-01706</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>
 <tr><td>Samurai Deeper Kyo [NTSC-J]</td><td>SLPS-03506</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Intro and FMV's display glitches. Game works almost perfectly with some drops in fps during fights. Slow loadings.</td></tr>
-<tr><td>Shaman King Spirit of Shamans [NTSC-J]</td><td>SLPS-03432</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Slow input from buttons, some backgrounds do not appear. Fighting is near impossible.</td></tr>
+<tr><td>Shaman King Spirit of Shamans [NTSC-J]</td><td>SLPS-03432</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Slow input from buttons, some backgrounds do not appear. Fighting is near impossible.Rendering does not solve the problem</td></tr>
 <tr><td>Sheep Dog 'N' Wolf</td><td>SLES-02895</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Speedball 2100</td><td>SLES-02782</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Spider - The Video Game</td><td>SLUS-00230</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
