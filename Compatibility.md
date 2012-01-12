@@ -91,6 +91,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Resident Evil Director's Cut [Dual Shock Edition]</td><td>SLUS-00747</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering. Can use hardware rendering with some graphic glitches</td></tr>
 <tr><td>Resident Evil 2 Disc 1</td><td>SLES-00972</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Ridge Racer 4</td><td>SCES-01706</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>
+  <tr><td>Rival Schools United by Fate[Evolution Disc]</td><td>SLUS-00771</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Samurai Deeper Kyo [NTSC-J]</td><td>SLPS-03506</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Intro and FMV's display glitches. Game works almost perfectly with some drops in fps during fights. Slow loadings.</td></tr>
 <tr><td>Shaman King Spirit of Shamans [NTSC-J]</td><td>SLPS-03432</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Slow input from buttons, some backgrounds do not appear. Fighting is near impossible.Rendering does not solve the problem</td></tr>
 <tr><td>Sheep Dog 'N' Wolf</td><td>SLES-02895</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
@@ -110,6 +111,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Um Jammer Lammy</td><td>SLES-01753</td><td>Crash Bandicoot EU</td><td>Playable</td><td>few glitched screens but playable</td></tr>
   <tr><td>Vagrant Story</td><td>SLES-02754</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>
   <tr><td>Warcraft II: The Dark Saga</td><td>SLUS-00480</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+  <tr><td>Warpath Jurassic Park</td><td>SLUS-00976</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Wipeout</td><td>SCUS-94301</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Does not get past loading screen.</td></tr>
 <tr><td>Wipeout 3</td><td>SLUS-00865</td><td>Crash Bandicoot USA</td><td>Playble</td><td>No Music</td></tr>
 <tr><td>Wipeout XL</td><td>SCUS-94351</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Does not get past loading screen.</td></tr>
