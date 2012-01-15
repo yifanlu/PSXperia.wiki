@@ -32,7 +32,8 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Crash Bandicoot 2</td><td>SCUS-94154</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bandicoot 3</td><td>SCUS-94244</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bash</td><td>SCUS-94570</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
-  <tr><td>Crash Team Racing</td><td>SCUS-94426</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches in intro and menu</td></tr>
+  <tr><td>Crash Team Racing</td><td>SCUS-94426</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches in intro and menu.
+Aku Aku's mouth doesn't move when talking (adventure).</td></tr>
 <tr><td>The Crow: City of Angels</td><td>SLES-00279</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Diablo</td><td>SLUS-00619</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Die Hard Trillogy 2</td><td>SLES-02746</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
