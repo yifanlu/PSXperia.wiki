@@ -77,6 +77,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Metal Slug X</td><td>SLUS-01212</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Micro Maniacs</td><td>SLES-01921</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Mr Driller</td><td>SLES-02771</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+<tr><td>NBA Extreme Jam</td><td>SLUS-00388</td><td>Crash Bandicoot USA</td><td>Perfect </td><td>Some of the intro screens are messed up. Actual game play is flawless.</td></tr>
 <tr><td>NBA Live 2001</td><td>SLUS-01271</td><td>Crash Bandicoot USA</td><td>Broken </td><td>Will not get past first loading screen</td></tr>  
 <tr><td>NBA Live 2002</td><td>SLUS-01416</td><td>Crash Bandicoot USA</td><td>Broken </td><td>Will not get past first loading screen</td></tr>  
 <tr><td>NBA Live 2003</td><td>SLUS-01483</td><td>Crash Bandicoot USA</td><td>Broken </td><td>Will not get past first loading screen</td></tr>
