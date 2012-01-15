@@ -59,7 +59,7 @@ Aku Aku's mouth doesn't move when talking (adventure).</td></tr>
 <tr><td>Harvest Moon Back to Nature</td><td>SLUS-01115</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some video glitches. Use software Rendering</td></tr>
 <tr><td>Hogs of War</td><td>SLES-01041</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Hot Wheels: Extreme Racing</td><td>SLUS-01293</td><td>Crash Bandicoot EU</td><td>Playable</td><td></td></tr>
-<tr><td>Hot Wheels: Turbo Racing</td><td>SLUS-00964</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Screen and sound glitch out at the Electronic Arts screen. The game wont continue and will loop the electronic arts sound clip until the game is closed.. This screen is unskipable.</td></tr>
+<tr><td>Hot Wheels: Turbo Racing</td><td>SLUS-00964</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Screen and sound glitch out at the Electronic Arts screen. The game wont continue and will loop the electronic arts sound clip until the game is closed.. This screen is unskipable. Software rendering does not fix this.</td></tr>
 <tr><td>Hydro Thunder</td><td>SLES-02337</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>In The Hunt</td><td>SLUS00172</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Italian Job</td><td>SLES-03489</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past the first loading screen</td></tr>
