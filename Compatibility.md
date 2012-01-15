@@ -50,6 +50,7 @@ Aku Aku's mouth doesn't move when talking (adventure).</td></tr>
 <tr><td>Gex</td><td>SLUS-00042</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
 <tr><td>Gran Turismo (Simulation Disc)</td><td>SLES-02380</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>So Addictive!</td></tr>
 <tr><td>Gran Turismo (Arcade Mode Disc)</td><td>SLES-02380</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Analog Works!</td></tr>
+<tr><td>Gran Turismo 2 (Simulation Mode)</td><td>SLES-94488</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering. Broken if not used.</td></tr>
 <tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past first loading screen</td></tr>
 <tr><td>Grand Theft Auto 2</td><td>SLES-01404</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Gundam Battle Assault</td><td>SLUS-01226</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Very slight graphical glitches.
