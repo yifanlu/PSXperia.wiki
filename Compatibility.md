@@ -32,7 +32,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Crash Bandicoot 2</td><td>SCUS-94154</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bandicoot 3</td><td>SCUS-94244</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bash</td><td>SCUS-94570</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
-  <tr><td>Crash Bash</td><td>SCES-02834</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+  <tr><td>Crash Bash</td><td>SCES-02834</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>I haven't tried SW rendering.</td></tr>
   <tr><td>Crash Team Racing</td><td>SCUS-94426</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Some minor glitches in intro and menu. (Aku Aku's mouth doesn't move when talking. SAVE OFTEN! There is a bug that causes the memory card to go missing. Quit the game completely and reload last save to fix(adventure)).</td></tr>
  <tr><td>Crash Team Racing</td><td>SCES-02105</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Some minor glitches in Adventure Mode (Aku Aku's mouth doesn't move when talking). I Haven't tested the game too much, maybe some issues could come out while playing it.</td></tr>
 <tr><td>The Crow: City of Angels</td><td>SLES-00279</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
@@ -54,7 +54,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Gex</td><td>SLUS-00042</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
 <tr><td>Gran Turismo</td><td>SLES-02380</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>So Addictive!</td></tr>
 <tr><td>Gran Turismo</td><td>SLES-02380</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Analog Works!</td></tr>
-<tr><td>Gran Turismo</td><td>SCES-00984</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Analog Works, music isn't played in options menu & cars lights doesn't work.</td></tr>
+<tr><td>Gran Turismo</td><td>SCES-00984</td><td>Crash Bandicoot USA</td><td>Playable</td><td>With HW rendering analog Works, but music isn't played in options menu & cars lights doesn't work. Maybe with SW render those problems will solve.</td></tr>
 <tr><td>Gran Turismo 2 (Simulation Mode)</td><td>SLUS-94488</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering. Broken if not used.</td></tr>
 <tr><td>Gran Turismo 2 (Simulation Mode)</td><td>SCES-12380</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Use HW rendering, crashes after 10 seconds on the main map.</td></tr>
 <tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past first loading screen</td></tr>
