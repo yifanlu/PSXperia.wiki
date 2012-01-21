@@ -41,6 +41,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Dino Crisis</td><td>SLES-02210</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Some errors during initial Developers FMV's, everything else seems OK for now. Haven't tried SW rendering, maybe it could solve initial FMV errors.</td></tr>
  <tr><td>Disney's Hercules</td><td>SCES-00891</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Driver</td><td>SLES-01816</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>  
+ <tr><td>Driver</td><td>SLES-01977</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Lags just a bit in harsh situations with HW rendering, but it could be an original game flaw. I Haven't tried SW Rendering.</td><tr>  
   <tr><td>Einhänder</td><td>SCUS-94243</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr> 
   <tr><td>Final Doom</td><td>SLUS-00331</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Locks up at loading screen</td></tr>
@@ -48,6 +49,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Final Fantasy VIII (NTSC-U)</td><td>SLUS-00892</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td></tr>
   <tr><td>Final Fantasy Tactics</td><td>SCUS-94221</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr> 
   <tr><td>Fire Pro Wrestling G</td><td>SLPS-02065</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering to avoid minor graphical glitches.</td></tr>
+  <tr><td>G-Police - Weapons Of Justice</td><td>SCES-01920</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use HW renderer, crashes with SW. Major graphical glitches during gameplay, it's still playable with some will.</td></tr>
 <tr><td>Gex</td><td>SLUS-00042</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
 <tr><td>Gran Turismo (Simulation Disc)</td><td>SLES-02380</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>So Addictive!</td></tr>
 <tr><td>Gran Turismo (Arcade Mode Disc)</td><td>SLES-02380</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Analog Works!</td></tr>
@@ -74,10 +76,11 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Mortal Kombat 4</td><td>SLUS-00605</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>MegaMan 8</td><td>SLUS-00453</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
 <tr><td>Megaman Legends</td><td>SLES-01485</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Graphical glitches causing a flickering screen, works perfect with SW Rendering</td></tr>
-<tr><td>MegaMan Legends 2</td><td>SLUS-01140</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
-<tr><td>MegaMan X4</td><td>SLUS-00561</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
-<tr><td>MegaMan X5</td><td>SLUS-01334</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
-<tr><td>MegaMan X6</td><td>SLUS-01395</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
+<tr><td>MegaMan Legends 2</td><td>SLUS-01140</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.</td></tr>
+<tr><td>MegaMan X4</td><td>SLUS-00561</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.</td></tr>
+<tr><td>MegaMan X5</td><td>SLUS-01334</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.</td></tr>
+<tr><td>MegaMan X6</td><td>SLUS-01395</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.</td></tr>
+<tr><td>Metal Gear Solid (Discs 1 & 2)</td><td>SLES-01508 & SLES 11508</td><td>Crash Bandicoot USA</td><td>Broken</td><td>With or without SW rendering, hangs after any selection in the main menu.</td></tr>
 <tr><td>Metal Slug X</td><td>SLUS-01212</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Micro Maniacs</td><td>SLES-01921</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Mr Driller</td><td>SLES-02771</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
