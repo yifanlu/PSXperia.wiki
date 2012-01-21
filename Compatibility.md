@@ -80,7 +80,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>MegaMan X4</td><td>SLUS-00561</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.</td></tr>
 <tr><td>MegaMan X5</td><td>SLUS-01334</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.</td></tr>
 <tr><td>MegaMan X6</td><td>SLUS-01395</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.</td></tr>
-<tr><td>Metal Gear Solid (Discs 1 & 2)</td><td>SLES-01508 & SLES 11508</td><td>Crash Bandicoot USA</td><td>Broken</td><td>With or without SW rendering, hangs after any selection in the main menu.</td></tr>
+<tr><td>Metal Gear Solid (Discs 1 & 2)</td><td>SLES-01508 & SLES 11508</td><td>Crash Bandicoot USA</td><td>Broken</td><td>With or without SW rendering, there's no sound & the game hangs after any selection in the main menu.</td></tr>
 <tr><td>Metal Slug X</td><td>SLUS-01212</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Micro Maniacs</td><td>SLES-01921</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Mr Driller</td><td>SLES-02771</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
