@@ -50,7 +50,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Gran Turismo (Simulation Disc)</td><td>SLES-02380</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>So Addictive!</td></tr>
 <tr><td>Gran Turismo (Arcade Mode Disc)</td><td>SLES-02380</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Analog Works!</td></tr>
 <tr><td>Gran Turismo 2 (Simulation Mode)</td><td>SLUS-94488</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering. Broken if not used.</td></tr>
-<tr><td>Gran Turismo 2 (Simulation Mode)</td><td>SLES-12380</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Use HW rendering, crashes after 10 seconds on the main map.</td></tr>
+<tr><td>Gran Turismo 2 (Simulation Mode)</td><td>SCES-12380</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Use HW rendering, crashes after 10 seconds on the main map.</td></tr>
 <tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past first loading screen</td></tr>
 <tr><td>Grand Theft Auto 2</td><td>SLES-01404</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Gundam Battle Assault</td><td>SLUS-01226</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Very slight graphical glitches.
@@ -107,7 +107,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Star Wars: Dark Forces</td><td>SLUS-00297</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Suikoden II</td><td>SLUS-00958</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Super Robot Wars Alpha Gaiden(eng)</td><td>SLPS-03147</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches during attack animations</td></tr>
-  <tr><td>Syphon Filter (ITA)</td><td>SLES-01913</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Perfect with HW rendering. Never tried SW rendering.</td></tr>
+  <tr><td>Syphon Filter (ITA)</td><td>SCES-01913</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Perfect with HW rendering. Never tried SW rendering.</td></tr>
   <tr><td>Tekken 3</td><td>SLUS-00402</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use hardware rendering for hi-res models and graphics. Minor graphic glitches in character selection screen. Press start to skip ending credits or else game will hang up.</td></tr>
   <tr><td>Thrasher : Skate and Destroy</td><td>SLUS-00935</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>The music of the first menu stops suddenly and starts again, but the game runs perfectly.</td></tr>
 <tr><td>Tombi!</td><td>SCES-01330</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
