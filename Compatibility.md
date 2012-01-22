@@ -34,19 +34,18 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Crash Bash</td><td>SCUS-94570</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bash</td><td>SCES-02834</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>I haven't tried SW rendering.</td></tr>
   <tr><td>Crash Team Racing</td><td>SCUS-94426</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Some minor glitches in intro and menu. (Aku Aku's mouth doesn't move when talking. SAVE OFTEN! There is a bug that causes the memory card to go missing. Quit the game completely and reload last save to fix(adventure)).</td></tr>
- <tr><td>Crash Team Racing</td><td>SCES-02105</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Some minor glitches in Adventure Mode (Aku Aku's mouth doesn't move when talking). I Haven't tested the game too much, maybe some issues could come out while playing it.</td></tr>
+ <tr><td>Crash Team Racing</td><td>SCES-02105</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Some minor glitches in Adventure Mode (Aku Aku's mouth doesn't move when talking), same with SW rendering. I Haven't tested the game too much, maybe some issues could come out while playing it.</td></tr>
 <tr><td>The Crow: City of Angels</td><td>SLES-00279</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Diablo</td><td>SLUS-00619</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Die Hard Trilogy 2</td><td>SLES-02746</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Digimon World 3</td><td>SLUS-01436</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>FMV's have some drops in fps.</td></tr>
-<tr><td>Dino Crisis</td><td>SLES-02210</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Some errors during initial Developers FMV's, everything else seems OK for now. Haven't tried SW rendering, maybe it could solve initial FMV errors.</td></tr>
+<tr><td>Dino Crisis</td><td>SLES-02210</td><td>Crash Bandicoot USA</td><td>Playable</td><td>With HW rendering there are some errors during initial Developers FMVs, everything else seems OK. SW rendering solves FMV problems, but FMVs are slower than those in HW rendering and dialogues are cut. I suggest to use HW.</td></tr>
  <tr><td>Disney's Hercules</td><td>SCES-00891</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Driver</td><td>SLES-01816</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>  
- <tr><td>Driver</td><td>SLES-01977</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Lags just a bit in harsh situations with HW rendering, but it could be an original game flaw. I Haven't tried SW Rendering.</td><tr>  
+ <tr><td>Driver</td><td>SLES-01977</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Lags just a bit in harsh situations with HW rendering, but it could be an original game flaw. Crashes @ "verifying Memory Cards" message on SW Rendering.</td><tr>  
   <tr><td>Einhänder</td><td>SCUS-94243</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr> 
 <tr><td>Fighting Force</td><td>SLES-00731</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot to PS logo, in HW or SW rendering.</td></tr> 
-
   <tr><td>Final Doom</td><td>SLUS-00331</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Locks up at loading screen</td></tr>
   <tr><td>Final Fantasy VII</td><td>SCUS-94163</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering</td></tr>
 <tr><td>Final Fantasy VIII (NTSC-U)</td><td>SLUS-00892</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td></tr>
@@ -56,7 +55,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Gex</td><td>SLUS-00042</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
 <tr><td>Gran Turismo</td><td>SLES-02380</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>So Addictive!</td></tr>
 <tr><td>Gran Turismo</td><td>SLES-02380</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Analog Works!</td></tr>
-<tr><td>Gran Turismo</td><td>SCES-00984</td><td>Crash Bandicoot USA</td><td>Playable</td><td>With HW rendering analog Works, but music isn't played in options menu & cars lights doesn't work. Maybe with SW render those problems will solve.</td></tr>
+<tr><td>Gran Turismo</td><td>SCES-00984</td><td>Crash Bandicoot USA</td><td>Playable</td><td>With HW rendering analog Works, but music isn't played in options, during races, in arcade mode and language menu & cars lights doesn't work. With SW rendering cars lights work, but there aren't imporovements for the music.</td></tr>
 <tr><td>Gran Turismo 2 (Simulation Mode)</td><td>SLUS-94488</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering. Broken if not used.</td></tr>
 <tr><td>Gran Turismo 2 (Simulation Mode)</td><td>SCES-12380</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Use HW rendering, crashes after 10 seconds on the main map.</td></tr>
 <tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past first loading screen</td></tr>
