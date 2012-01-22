@@ -62,6 +62,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past first loading screen</td></tr>
 <tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot.</td></tr>
 <tr><td>Grand Theft Auto 2</td><td>SLES-01404</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+<tr><td>Grand Theft Auto 2</td><td>SLES-01404</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use HW rendering, crashes with SW. There's no music in the main menu and cars' radios are mute. Maybe the emulator doesn't support CDXA tracks? Everything else works good.</td></tr>
 <tr><td>Gundam Battle Assault</td><td>SLUS-01226</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Very slight graphical glitches.
 <tr><td>Gundam Battle Assault 2</td><td>SLUS-01418</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Very slight graphical glitches.
   <tr><td>Harry Potter and the Chamber of Secrets</td><td>SLES-03972</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Freezes during intro scene</td></tr>
@@ -76,6 +77,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Jade Cocoon: The Legend of Tamamayu</td><td>SLES-02201</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some corruption on videos. Use software rendering</td></tr>
 <tr><td>Jumping Flash!</td><td>SCUS-94103</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Jumping Flash! 2</td><td>SCUS-94108</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering. Some slight graphical errors.</td></tr>
+<tr><td>Kula World</td><td>SCES-01000</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>I haven't tried SW rendering, the game runs flawlessly with HW rendering.</td></tr>
 <tr><td>Lunar: Silver Star Story Complete</td><td>SLUS-00628</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Macross VF-X2 [NTSC-J]</td><td>SLPS-02237</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Intro and FMV's display glitches.</td></tr>
   <tr><td>Mortal Kombat 4</td><td>SLUS-00605</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
@@ -118,6 +120,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Suikoden II</td><td>SLUS-00958</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Super Robot Wars Alpha Gaiden(eng)</td><td>SLPS-03147</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches during attack animations</td></tr>
   <tr><td>Syphon Filter (ITA)</td><td>SCES-01913</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Perfect with HW rendering. Never tried SW rendering.</td></tr>
+  <tr><td>Tekken</td><td>SCES-00005</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot to PS logo, in HW or SW rendering.</td></tr>
   <tr><td>Tekken 3</td><td>SLUS-00402</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use hardware rendering for hi-res models and graphics. Minor graphic glitches in character selection screen. Press start to skip ending credits or else game will hang up.</td></tr>
   <tr><td>Thrasher : Skate and Destroy</td><td>SLUS-00935</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>The music of the first menu stops suddenly and starts again, but the game runs perfectly.</td></tr>
 <tr><td>Tombi!</td><td>SCES-01330</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
