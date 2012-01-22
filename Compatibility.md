@@ -60,6 +60,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Gran Turismo 2 (Simulation Mode)</td><td>SLUS-94488</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering. Broken if not used.</td></tr>
 <tr><td>Gran Turismo 2 (Simulation Mode)</td><td>SCES-12380</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Use HW rendering, crashes after 10 seconds on the main map.</td></tr>
 <tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past first loading screen</td></tr>
+<tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot.</td></tr>
 <tr><td>Grand Theft Auto 2</td><td>SLES-01404</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Gundam Battle Assault</td><td>SLUS-01226</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Very slight graphical glitches.
 <tr><td>Gundam Battle Assault 2</td><td>SLUS-01418</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Very slight graphical glitches.
