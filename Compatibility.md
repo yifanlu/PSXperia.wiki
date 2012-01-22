@@ -107,7 +107,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Resident Evil Director's Cut [Dual Shock Edition]</td><td>SLUS-00747</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering. Can use hardware rendering with some graphic glitches</td></tr>
 <tr><td>Resident Evil Director's Cut</td><td>SLES-00969</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Perfect with HW rendering. Never tried SW rendering.</td></tr>
 <tr><td>Resident Evil 2 (Disc 1)</td><td>SLES-00972</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
-<tr><td>Resident Evil 2 (Disc 1)</td><td>SLES-00972</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot to PS logo, in HW or SW rendering.</td></tr>
+<tr><td>Resident Evil 2 (Disc 1 & 2)</td><td>SLES-00972 & SLES-10972</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot to PS logo, in HW or SW rendering.</td></tr>
   <tr><td>Ridge Racer 4</td><td>SCES-01706</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>
   <tr><td>Rival Schools United by Fate[Evolution Disc]</td><td>SLUS-00771</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Samurai Deeper Kyo [NTSC-J]</td><td>SLPS-03506</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Intro and FMV's display glitches. Game works almost perfectly with some drops in fps during fights. Slow loadings.</td></tr>
