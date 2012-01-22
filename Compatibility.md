@@ -62,7 +62,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past first loading screen</td></tr>
 <tr><td>Grand Theft Auto</td><td>SLES-00032</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot.</td></tr>
 <tr><td>Grand Theft Auto 2</td><td>SLES-01404</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
-<tr><td>Grand Theft Auto 2</td><td>SLES-01404</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use HW rendering, crashes with SW. There's no music in the main menu and cars' radios are mute. Maybe the emulator doesn't support CDXA tracks? Everything else works good.</td></tr>
+<tr><td>Grand Theft Auto 2</td><td>SLES-01404</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use HW rendering, crashes with SW. There's no music in the main menu, logos on the main menu are somewhat ruined and cars' radios are mute. Maybe the emulator doesn't support CDXA tracks? Everything else works good.</td></tr>
 <tr><td>Gundam Battle Assault</td><td>SLUS-01226</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Very slight graphical glitches.
 <tr><td>Gundam Battle Assault 2</td><td>SLUS-01418</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Very slight graphical glitches.
   <tr><td>Harry Potter and the Chamber of Secrets</td><td>SLES-03972</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Freezes during intro scene</td></tr>
