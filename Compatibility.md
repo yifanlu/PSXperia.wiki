@@ -45,6 +45,7 @@ This is a list of games converted with PSXperia and their playability.
  <tr><td>Driver</td><td>SLES-01977</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Lags just a bit in harsh situations with HW rendering, but it could be an original game flaw. Crashes @ "verifying Memory Cards" message on SW Rendering.</td><tr>  
   <tr><td>Einhänder</td><td>SCUS-94243</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr> 
+<tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Broken</td><td>I've tried this game reading here that it was perfect, but it doesn't even boot just like the PAL game, in HW or SW rendering. Maybe is my mobile that causes problems?</td></tr> 
 <tr><td>Fighting Force</td><td>SLES-00731</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot to PS logo, in HW or SW rendering.</td></tr> 
   <tr><td>Final Doom</td><td>SLUS-00331</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Locks up at loading screen</td></tr>
   <tr><td>Final Fantasy VII</td><td>SCUS-94163</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering</td></tr>
