@@ -47,6 +47,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr> 
 <tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Broken</td><td>I've tried this game reading here that it was perfect, but it doesn't even boot just like the PAL game, in HW or SW rendering. Maybe is my mobile that causes problems?</td></tr> 
 <tr><td>Fighting Force</td><td>SLES-00731</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot to PS logo, in HW or SW rendering.</td></tr> 
+<tr><td>Fighting Force 2</td><td>SLES-02237</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Audio is completely messed up, video is fine. Crashes after 5 seconds of gameplay with SW rendering.</td></tr> 
   <tr><td>Final Doom</td><td>SLUS-00331</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Locks up at loading screen</td></tr>
   <tr><td>Final Fantasy VII</td><td>SCUS-94163</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering</td></tr>
 <tr><td>Final Fantasy VIII (NTSC-U)</td><td>SLUS-00892</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td></tr>
