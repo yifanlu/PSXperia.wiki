@@ -40,10 +40,10 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Die Hard Trilogy 2</td><td>SLES-02746</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Digimon World 3</td><td>SLUS-01436</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>FMV's have some drops in fps.</td></tr>
 <tr><td>Dino Crisis</td><td>SLES-02210</td><td>Crash Bandicoot USA</td><td>Playable</td><td>With HW rendering there are some errors during initial Developers FMVs, everything else seems OK. SW rendering solves FMV problems, but FMVs are slower than those in HW rendering and dialogues are cut. I suggest to use HW.</td></tr>
+<tr><td>Dino Crisis 2</td><td>SLES-03224</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot, with or without SW rendering.</td></tr>
  <tr><td>Disney's Hercules</td><td>SCES-00891</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
-  <tr><td>Driver</td><td>SLES-01816</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>  
- <tr><td>Driver</td><td>SLES-01977</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Lags just a bit in harsh situations with HW rendering, but it could be an original game flaw. Crashes @ "verifying Memory Cards" message on SW Rendering.</td><tr>  
-  <tr><td>Einhänder</td><td>SCUS-94243</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+  <tr><td>Driver</td><td>SLES-01816</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr><tr><td>Driver</td><td>SLES-01977</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Lags just a bit in harsh situations with HW rendering, but it could be an original game flaw. Crashes @ "verifying Memory Cards" message on SW Rendering.</td><tr>  
+<tr><td>Ehrgeiz</td><td>SLES-02111</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Music is absent in FMVs and during the game, sound effects works. Working with HW rendering.</td><tr>    <tr><td>Einhänder</td><td>SCUS-94243</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr> 
 <tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Broken</td><td>I've tried this game reading here that it was perfect, but it doesn't even boot just like the PAL game, in HW or SW rendering. Maybe is my mobile that causes problems?</td></tr> 
 <tr><td>Fighting Force</td><td>SLES-00731</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot to PS logo, in HW or SW rendering.</td></tr> 
@@ -128,6 +128,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Tombi!</td><td>SCES-01330</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Tomba!</td><td>SCUS-94236</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Tomba! 2 - The Evil Swine Returns</td><td>SCUS-94454</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+<tr><td>Tony Hawk's Pro Skater 4</td><td>SLUS-01485</td><td>Crash Bandicoot USA</td><td>Broken</td><td> Boots up, but 3D models are completely broken, unplayable even with some will. Tested with HW and SW rendering.</td></tr>
 <tr><td>Twisted Metal 2</td><td>SCUS-94306</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Twisted Metal 4</td><td>SCUS-94560</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering, unplayable using hardware rendering. Few graphic glitches. Loading bar loads backwards. Runs at normal speeds.</td></tr>
 <tr><td>Um Jammer Lammy</td><td>SLES-01753</td><td>Crash Bandicoot EU</td><td>Playable</td><td>few glitched screens but playable</td></tr>
