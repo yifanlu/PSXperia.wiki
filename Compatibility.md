@@ -114,7 +114,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Samurai Deeper Kyo [NTSC-J]</td><td>SLPS-03506</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Intro and FMV's display glitches. Game works almost perfectly with some drops in fps during fights. Slow loadings.</td></tr>
 <tr><td>Shaman King Spirit of Shamans [NTSC-J]</td><td>SLPS-03432</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Slow input from buttons, some backgrounds do not appear. Fighting is near impossible.Rendering does not solve the problem</td></tr>
 <tr><td>Sheep Dog 'N' Wolf</td><td>SLES-02895</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
-<tr><td>Silent Hill</td><td>SLUS-00707</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering.</td></tr>
+<tr><td>Silent Hill</td><td>SLUS-00707</td><td>Crash Bandicoot US</td><td>Perfect</td><td>Tested with Crash Bandicoot 1.0.3 US, Android 2.3.4 UK Room, use software rendering.</td></tr>
 <tr><td>Speedball 2100</td><td>SLES-02782</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Spider - The Video Game</td><td>SLUS-00230</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
   <tr><td>Spyro 2: Ripto's Rage</td><td>SCUS-94425
