@@ -123,6 +123,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Suikoden II</td><td>SLUS-00958</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Super Robot Wars Alpha Gaiden(eng)</td><td>SLPS-03147</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches during attack animations</td></tr>
   <tr><td>Syphon Filter (ITA)</td><td>SCES-01913</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Perfect with HW rendering. Never tried SW rendering.</td></tr>
+<tr><td>Tales of Destiny II</td><td>SLUS-01355 (disc 1)<br>SLUS-01367 (disc 2)<br>SLUS-01368 (disc 3)</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Also know as Tales of Eternia. SW-render value must be "true" to play it perfectly. If the value is "false", still playable but there are some glitches.<br> Tested in Android 2.3.3</td></tr>
   <tr><td>Tekken</td><td>SCES-00005</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot to PS logo, in HW or SW rendering.</td></tr>
   <tr><td>Tekken 3</td><td>SLUS-00402</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use hardware rendering for hi-res models and graphics. Minor graphic glitches in character selection screen. Press start to skip ending credits or else game will hang up.</td></tr>
   <tr><td>Thrasher : Skate and Destroy</td><td>SLUS-00935</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>The music of the first menu stops suddenly and starts again, but the game runs perfectly.</td></tr>
