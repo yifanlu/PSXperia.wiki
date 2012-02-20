@@ -127,6 +127,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Tekken</td><td>SCES-00005</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot to PS logo, in HW or SW rendering.</td></tr>
   <tr><td>Tekken 3</td><td>SLUS-00402</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use hardware rendering for hi-res models and graphics. Minor graphic glitches in character selection screen. Press start to skip ending credits or else game will hang up.</td></tr>
   <tr><td>Thrasher : Skate and Destroy</td><td>SLUS-00935</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>The music of the first menu stops suddenly and starts again, but the game runs perfectly.</td></tr>
+<tr><td>Threads of Fate</td><td>SLUS-01019</td><td>Crash Bandicoot US</td><td>Broken</td><td>For some reason the game will automatically exit/close. After you select the character you want.</td></tr>
 <tr><td>Tombi!</td><td>SCES-01330</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Tomba!</td><td>SCUS-94236</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Tomba! 2 - The Evil Swine Returns</td><td>SCUS-94454</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
