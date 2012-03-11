@@ -23,6 +23,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Bloody Roar II</td><td>SCUS-94424</td><td>Crash Bandicoot USA</td><td>Broken</td><td>No models with out Software Rending.  Runs very slow with software rendering.  (Frame Skip tried, still to slow to be playable)
 <tr><td>Breath of Fire III</td><td>SLUS-00422</td><td>Crash Bandicoot USA</td><td>Playble</td><td>Screen blacks out on random frames during character movement. (Runs perfect with Software Rendering.)</td></tr>
 <tr><td>Breath of Fire IV</td><td>SLUS-01324</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering
+<tr><td>Bushido Blade 2</td><td>SLUS-00663</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>
 <tr><td>Bust-A-Groove</td><td>SCUS-94263</td><td>Crash Bandicoot USA</td><td>Perfect</td></tr></td></tr>
 <tr><td>Bust-A-Groove 2</td><td>SLUS-01159</td><td>Crash Bandicoot USA</td><td>Perfect</td></tr></td></tr>
 <tr><td>Buster Bros. Collection</td><td>SLUS-00208</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use Software Rendering. No Music. Slight graphical glitches.
@@ -42,7 +43,8 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Dino Crisis</td><td>SLES-02210</td><td>Crash Bandicoot USA</td><td>Playable</td><td>With HW rendering there are some errors during initial Developers FMVs, everything else seems OK. SW rendering solves FMV problems, but FMVs are slower than those in HW rendering and dialogues are cut. I suggest to use HW.</td></tr>
 <tr><td>Dino Crisis 2</td><td>SLES-03224</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot, with or without SW rendering.</td></tr>
  <tr><td>Disney's Hercules</td><td>SCES-00891</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
-  <tr><td>Driver</td><td>SLES-01816</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr><tr><td>Driver</td><td>SLES-01977</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Lags just a bit in harsh situations with HW rendering, but it could be an original game flaw. Crashes @ "verifying Memory Cards" message on SW Rendering.</td><tr>  
+  <tr><td>Driver</td><td>SLES-01816</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr><tr><td>Driver</td><td>SLES-01977</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Lags just a bit in harsh situations with HW rendering, but it could be an original game flaw. Crashes @ "verifying Memory Cards" message on SW Rendering.</td><tr> 
+<tr><td>Echo Night</td><td>SLUS-00820</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Ehrgeiz</td><td>SLES-02111</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Music is absent in FMVs and during the game, sound effects works. Working with HW rendering.</td><tr>    <tr><td>Einhänder</td><td>SCUS-94243</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr> 
 <tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Broken</td><td>I've tried this game reading here that it was perfect, but it doesn't even boot just like the PAL game, in HW or SW rendering. Maybe is my mobile that causes problems?</td></tr> 
@@ -134,6 +136,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Tony Hawk's Pro Skater 4</td><td>SLUS-01485</td><td>Crash Bandicoot USA</td><td>Broken</td><td> Boots up, but 3D models are completely broken, unplayable even with some will. Tested with HW and SW rendering.</td></tr>
 <tr><td>Twisted Metal 2</td><td>SCUS-94306</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Twisted Metal 4</td><td>SCUS-94560</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering, unplayable using hardware rendering. Few graphic glitches. Loading bar loads backwards. Runs at normal speeds.</td></tr>
+<tr><td>Twisted Metal: Small Brawl</td><td>SCUS-94642</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Um Jammer Lammy</td><td>SLES-01753</td><td>Crash Bandicoot EU</td><td>Playable</td><td>few glitched screens but playable</td></tr>
   <tr><td>Vagrant Story</td><td>SLES-02754</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr>
   <tr><td>Warcraft II: The Dark Saga</td><td>SLUS-00480</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
