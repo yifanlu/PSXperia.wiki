@@ -77,6 +77,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Hot Wheels: Turbo Racing</td><td>SLUS-00964</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Screen and sound glitch out at the Electronic Arts screen. The game wont continue and will loop the electronic arts sound clip until the game is closed.. This screen is unskipable. Software rendering does not fix this.</td></tr>
 <tr><td>Hydro Thunder</td><td>SLES-02337</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>In The Hunt</td><td>SLUS00172</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+<tr><td>Intelligent Qube</td><td>SLUS94181</td><td>Crash Bandicoot US</td><td>Perfect</td><td></td></tr>
 <tr><td>Italian Job</td><td>SLES-03489</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Will not get past the first loading screen</td></tr>
   <tr><td>Jade Cocoon: The Legend of Tamamayu</td><td>SLES-02201</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some corruption on videos. Use software rendering</td></tr>
 <tr><td>Jumping Flash!</td><td>SCUS-94103</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
