@@ -121,9 +121,8 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Sheep Dog 'N' Wolf</td><td>SLES-02895</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Silent Hill</td><td>SLUS-00707</td><td>Crash Bandicoot US</td><td>Perfect</td><td>Tested with Crash Bandicoot 1.0.3 US, Android 2.3.4 UK Room, use software rendering.</td></tr>
 <tr><td>Speedball 2100</td><td>SLES-02782</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
-<tr><td>Spider - The Video Game</td><td>SLUS-00230</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.
-  <tr><td>Spyro 2: Ripto's Rage</td><td>SCUS-94425
-</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>No more portal freeze/locks</td></tr>
+<tr><td>Spider - The Video Game</td><td>SLUS-00230</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.<tr><td>Spyro 2: Ripto's Rage</td><td>SCUS-94425</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>No more portal freeze/locks</td></tr>
+<tr><td>Spyro 3: Year of the Dragon</td><td>SLUS-02835</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Star Wars: Dark Forces</td><td>SLUS-00297</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
 <tr><td>Suikoden II</td><td>SLUS-00958</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Super Robot Wars Alpha Gaiden(eng)</td><td>SLPS-03147</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches during attack animations</td></tr>
