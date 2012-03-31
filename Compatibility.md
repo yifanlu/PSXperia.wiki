@@ -14,7 +14,8 @@ This is a list of games converted with PSXperia and their playability.
 ## List
 <table>
   <tr><th>Game Name</th><th>Title ID</th><th>Source APK</th><th>Status</th><th>Notes</th></tr>
-  <tr><td>Ace Combat 2</td><td>SCES-00699</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software rendering</td></tr>
+<tr><td>Abe's Oddysee (Oddworld)</td><td>SLUS-00190</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>  
+<tr><td>Ace Combat 2</td><td>SCES-00699</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software rendering</td></tr>
 <tr><td>Alundra</td><td>SLES-01256</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Graphical glitches in message boxes and sometimes during the game itself, seems to work perfectly using sw rendering
 <tr><td>Alundra 2 - A New Legend Begins</td><td>SLUS-01017</td><td>Crash Bandicoot USA</td><td>Perfect</td></tr></td></tr>
 <tr><td>Anna Kournikova's Smash Court Tennis</td><td>SLES-01833</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Game is fine the characters are pixelated unplayable with SW</td></tr>
