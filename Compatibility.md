@@ -19,6 +19,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Alundra</td><td>SLES-01256</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Graphical glitches in message boxes and sometimes during the game itself, seems to work perfectly using sw rendering
 <tr><td>Alundra 2 - A New Legend Begins</td><td>SLUS-01017</td><td>Crash Bandicoot USA</td><td>Perfect</td></tr></td></tr>
 <tr><td>Anna Kournikova's Smash Court Tennis</td><td>SLES-01833</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Game is fine the characters are pixelated unplayable with SW</td></tr>
+<tr><td>Ape Escape</td><td>SCUS-94423</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Left analog stick is very stiff and usually tiptoe or walk.</td></tr>
 <tr><td>Arc the Lad</td><td>SLUS-01224</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
 <tr><td>Arc the Lad II</td><td>SLUS-01252</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
 <tr><td>Bloody Roar II</td><td>SCUS-94424</td><td>Crash Bandicoot USA</td><td>Broken</td><td>No models with out Software Rending.  Runs very slow with software rendering.  (Frame Skip tried, still to slow to be playable)
@@ -133,7 +134,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Thrasher : Skate and Destroy</td><td>SLUS-00935</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>The music of the first menu stops suddenly and starts again, but the game runs perfectly.</td></tr>
 <tr><td>Threads of Fate</td><td>SLUS-01019</td><td>Crash Bandicoot US</td><td>Broken</td><td>For some reason the game will automatically exit/close. After you select the character you want.</td></tr>
 <tr><td>Tombi!</td><td>SCES-01330</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
-<tr><td>Tomba!</td><td>SCUS-94236</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+<tr><td>Tomba!</td><td>SCUS-94236</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Audio lags, and background twitches in villages.</td></tr>
 <tr><td>Tomba! 2 - The Evil Swine Returns</td><td>SCUS-94454</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Tony Hawk's Pro Skater 4</td><td>SLUS-01485</td><td>Crash Bandicoot USA</td><td>Broken</td><td> Boots up, but 3D models are completely broken, unplayable even with some will. Tested with HW and SW rendering.</td></tr>
 <tr><td>Twisted Metal 2</td><td>SCUS-94306</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
