@@ -19,7 +19,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Alundra</td><td>SLES-01256</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Graphical glitches in message boxes and sometimes during the game itself, seems to work perfectly using sw rendering
 <tr><td>Alundra 2 - A New Legend Begins</td><td>SLUS-01017</td><td>Crash Bandicoot USA</td><td>Perfect</td></tr></td></tr>
 <tr><td>Anna Kournikova's Smash Court Tennis</td><td>SLES-01833</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Game is fine the characters are pixelated unplayable with SW</td></tr>
-<tr><td>Ape Escape</td><td>SCUS-94423</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.</td></tr>
+<tr><td>Ape Escape</td><td>SCUS-94423</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Funny thumbstick sensitivity and can't press L3 or R3.</td></tr>
 <tr><td>Arc the Lad</td><td>SLUS-01224</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
 <tr><td>Arc the Lad II</td><td>SLUS-01252</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
 <tr><td>Bloody Roar II</td><td>SCUS-94424</td><td>Crash Bandicoot USA</td><td>Broken</td><td>No models with out Software Rending.  Runs very slow with software rendering.  (Frame Skip tried, still to slow to be playable)
