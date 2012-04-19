@@ -147,4 +147,6 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Wipeout</td><td>SCUS-94301</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Does not get past loading screen.</td></tr>
 <tr><td>Wipeout 3</td><td>SLUS-00865</td><td>Crash Bandicoot USA</td><td>Playble</td><td>No Music</td></tr>
 <tr><td>Wipeout XL</td><td>SCUS-94351</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Does not get past loading screen.</td></tr>
+<tr><td>Xenogears</td><td>SLUS-00664GH</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Screen flickers during text, but so far was able to get to Doc's house.</td></tr>
+
 </table>
