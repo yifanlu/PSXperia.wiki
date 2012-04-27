@@ -135,7 +135,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Threads of Fate</td><td>SLUS-01019</td><td>Crash Bandicoot US</td><td>Broken</td><td>For some reason the game will automatically exit/close. After you select the character you want.</td></tr>
 <tr><td>Tombi!</td><td>SCES-01330</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Tomba!</td><td>SCUS-94236</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.</td></tr>
-<tr><td>Tomba! 2 The Evil Swine Returns</td><td>SCUS-94454</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some dialogue audio cuts off and background music glitches.</td></tr>
+<tr><td>Tomba! 2 The Evil Swine Returns</td><td>SCUS-94454</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some dialogue audio cuts off and background music glitches. Also, minor graphical glitches. Software Rendering makes it worse.</td></tr>
 <tr><td>Tony Hawk's Pro Skater 4</td><td>SLUS-01485</td><td>Crash Bandicoot USA</td><td>Broken</td><td> Boots up, but 3D models are completely broken, unplayable even with some will. Tested with HW and SW rendering.</td></tr>
 <tr><td>Twisted Metal 2</td><td>SCUS-94306</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Twisted Metal 4</td><td>SCUS-94560</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering, unplayable using hardware rendering. Few graphic glitches. Loading bar loads backwards. Runs at normal speeds.</td></tr>
