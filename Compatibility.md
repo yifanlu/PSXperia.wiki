@@ -47,7 +47,7 @@ This is a list of games converted with PSXperia and their playability.
  <tr><td>Disney's Hercules</td><td>SCES-00891</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Driver</td><td>SLES-01816</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr><tr><td>Driver</td><td>SLES-01977</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Lags just a bit in harsh situations with HW rendering, but it could be an original game flaw. Crashes @ "verifying Memory Cards" message on SW Rendering.</td><tr> 
 <tr><td>Echo Night</td><td>SLUS-00820</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
-<tr><td>Ehrgeiz</td><td>SLES-02111</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Music is absent in FMVs and during the game, sound effects works. Working with HW rendering.</td><tr>    <tr><td>Einhänder</td><td>SCUS-94243</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
+<tr><td>Ehrgeiz</td><td>SLES-02111</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td><tr>    <tr><td>Einhänder</td><td>SCUS-94243</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr> 
 <tr><td>Fighting Force</td><td>SLUS-00433</td><td>Crash Bandicoot USA</td><td>Broken</td><td>I've tried this game reading here that it was perfect, but it doesn't even boot just like the PAL game, in HW or SW rendering. Maybe is my mobile that causes problems?</td></tr> 
 <tr><td>Fighting Force</td><td>SLES-00731</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot to PS logo, in HW or SW rendering.</td></tr> 
