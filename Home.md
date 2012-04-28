@@ -16,7 +16,7 @@ For successive conversions, all you need to do is follow steps 6-8.
 ## Settings Guidelines
 When converting, you have the option to set the game name, description, icon, etc. Here are some of the things you need to know. (should = recommended, must = required)
 
-* Icon **must** be a PNG file and **should** be 170x170. This will also be the image that shows up in the Playstation Pocket app.
+* Icon **must** be a PNG file and **should** be 170x170, but it is recommended for software reasons and it looks like a normal app to use 160x160. This will also be the image that shows up in the Playstation Pocket app.
 
 * Title ID **must only** contain alphanumeric (A-Z, 0-9) characters and underscores (_).
 
