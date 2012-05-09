@@ -25,7 +25,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Bloody Roar II</td><td>SCUS-94424</td><td>Crash Bandicoot USA</td><td>Broken</td><td>No models with out Software Rending.  Runs very slow with software rendering.  (Frame Skip tried, still to slow to be playable)
 <tr><td>Breath of Fire III</td><td>SLUS-00422</td><td>Crash Bandicoot USA</td><td>Playble</td><td>Screen blacks out on random frames during character movement. (Runs perfect with Software Rendering.)</td></tr>
 <tr><td>Breath of Fire IV</td><td>SLUS-01324</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering
-<tr><td>Broken Sword: The Shadow of the Templars</td><td>SLUS-00484</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering</td></tr>
+<tr><td>Broken Sword: The Shadow of the Templars</td><td>SLUS-00484</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use Software Rendering. Animations sped up. Some dialogue is skipped.</td></tr>
 <tr><td>Bushido Blade 2</td><td>SLUS-00663</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>
 <tr><td>Bust-A-Groove</td><td>SCUS-94263</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Bust-A-Groove 2</td><td>SLUS-01159</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
