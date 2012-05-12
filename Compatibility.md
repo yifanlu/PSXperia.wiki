@@ -34,7 +34,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Chrono Trigger</td><td>SLUS-01363</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Also known as Final Fantasy Chronicles - Chrono Trigger</td></tr>
 <tr><td>Clock Tower</td><td>SLUS-00539</td><td>Clock Tower USA</td><td>Perfect</td><td>Perfect enough to play worry free. Sound little lacks in some parts</td></tr>
   <tr><td>Crash Bandicoot 2</td><td>SCUS-94154</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
-  <tr><td>Crash Bandicoot 3</td><td>SCUS-94244</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
+  <tr><td>Crash Bandicoot 3</td><td>SCUS-94244</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use SW rendering to fix the Crash's shadow glitch.</td></tr>
   <tr><td>Crash Bash</td><td>SCUS-94570</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Crash Bash</td><td>SCES-02834</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>I haven't tried SW rendering.</td></tr>
   <tr><td>Crash Team Racing</td><td>SCUS-94426</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Some minor glitches in intro and menu. (Aku Aku's mouth doesn't move when talking. SAVE OFTEN! There is a bug that causes the memory card to go missing. Quit the game completely and reload last save to fix(adventure)).</td></tr>
