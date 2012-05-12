@@ -6,8 +6,8 @@ To enable Software Rendering...
 
 2. Go into the folder and edit **preferences.xml**.
 
-3. Change **<boolean name="SW-render" value="false" />** to **<boolean name="SW-render" value="true" />** and save.
+3. Change _&lt;boolean name="SW-render" value="**false**" /&gt;_ to _&lt;boolean name="SW-render" value="**true**" /&gt;_ and save.
 
-If the file **preferences.xml** isn't created after playing the game, copy the file from the folder of another game, like the pre-installed one (ie **Crash Bandicoot**).
+If the file **preferences.xml** was not created after playing the game, copy the file from the folder of another game, like the pre-installed one (ie _Crash Bandicoot_).
 
 Software Rendering is now enabled.
