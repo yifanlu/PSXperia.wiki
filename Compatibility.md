@@ -44,6 +44,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Die Hard Trilogy 2</td><td>SLES-02746</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
 <tr><td>Digimon World 3</td><td>SLUS-01436</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>FMV's have some drops in fps.</td></tr>
 <tr><td>Dino Crisis</td><td>SLES-02210</td><td>Crash Bandicoot USA</td><td>Playable</td><td>With HW rendering there are some errors during initial Developers FMVs, everything else seems OK. SW rendering solves FMV problems, but FMVs are slower than those in HW rendering and dialogues are cut. I suggest to use HW.</td></tr>
+<tr><td>Dino Crisis 2</td><td>SLUS-01279</td><td>Crash Bandicoot USA</td><td>Playable</td><td>With HW rendering there are some errors during initial Developers FMVs, everything else seems OK.</td></tr>
 <tr><td>Dino Crisis 2</td><td>SLES-03224</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot, with or without SW rendering.</td></tr>
  <tr><td>Disney's Hercules</td><td>SCES-00891</td><td>Crash Bandicoot EU</td><td>Perfect</td><td></td></tr>
   <tr><td>Driver</td><td>SLES-01816</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software Rendering</td><tr><tr><td>Driver</td><td>SLES-01977</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Lags just a bit in harsh situations with HW rendering, but it could be an original game flaw. Crashes @ "verifying Memory Cards" message on SW Rendering.</td><tr> 
