@@ -130,6 +130,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Spider - The Video Game</td><td>SLUS-00230</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering.<tr><td>Spyro 2: Ripto's Rage</td><td>SCUS-94425</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>No more portal freeze/locks</td></tr>
 <tr><td>Spyro 3: Year of the Dragon</td><td>SLUS-02835</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
   <tr><td>Star Wars: Dark Forces</td><td>SLUS-00297</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Use software rendering</td></tr>
+<tr><td>Suikoden</td><td>SLUS-00292</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Runs perfectly on HW Rendering, but sound is shot.</td></tr>
 <tr><td>Suikoden II</td><td>SLUS-00958</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr>
   <tr><td>Super Robot Wars Alpha Gaiden(eng)</td><td>SLPS-03147</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Some minor glitches during attack animations</td></tr>
   <tr><td>Syphon Filter (ITA)</td><td>SCES-01913</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Perfect with HW rendering. Never tried SW rendering.</td></tr>
