@@ -31,6 +31,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Bust-A-Groove 2</td><td>SLUS-01159</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Buster Bros. Collection</td><td>SLUS-00208</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use Software Rendering. No Music. Slight graphical glitches.
   <tr><td>Castlevania - Symphony of the Night</td><td>SLUS-00067</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Main character is blacked out as is the health meter</td></tr>
+<tr><td>Chrono Cross</td><td>SLUS-01041</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Hangs after the title screen, then force closes.</td></tr>
 <tr><td>Chrono Trigger</td><td>SLUS-01363</td><td>Crash Bandicoot EU</td><td>Perfect</td><td>Also known as Final Fantasy Chronicles - Chrono Trigger</td></tr>
 <tr><td>Clock Tower</td><td>SLUS-00539</td><td>Clock Tower USA</td><td>Perfect</td><td>Perfect enough to play worry free. Sound little lacks in some parts</td></tr>
   <tr><td>Crash Bandicoot 2</td><td>SCUS-94154</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
