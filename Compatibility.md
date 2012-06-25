@@ -23,6 +23,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr><td>Arc the Lad</td><td>SLUS-01224</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
 <tr><td>Arc the Lad II</td><td>SLUS-01252</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
 <tr><td>Bloody Roar II</td><td>SCUS-94424</td><td>Crash Bandicoot USA</td><td>Broken</td><td>No models with out Software Rending.  Runs very slow with software rendering.  (Frame Skip tried, still to slow to be playable)
+<tr><td>Bomberman World</td><td>SLUS-00680</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>
 <tr><td>Breath of Fire III</td><td>SLUS-00422</td><td>Crash Bandicoot USA</td><td>Playble</td><td>Screen blacks out on random frames during character movement. (Runs perfect with Software Rendering.)</td></tr>
 <tr><td>Breath of Fire IV</td><td>SLUS-01324</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering
 <tr><td>Broken Sword: The Shadow of the Templars</td><td>SLUS-00484</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use Software Rendering. Animations sped up. Some dialogue is skipped. Timed puzzles may be impossible to pass.</td></tr>
@@ -136,6 +137,7 @@ This is a list of games converted with PSXperia and their playability.
   <tr><td>Syphon Filter (ITA)</td><td>SCES-01913</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Perfect with HW rendering. Never tried SW rendering.</td></tr>
 <tr><td>Tales of Destiny II</td><td>SLUS-01355 (disc 1)<br>SLUS-01367 (disc 2)<br>SLUS-01368 (disc 3)</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Also know as Tales of Eternia. SW-render value must be "true" to play it perfectly. If the value is "false", still playable but there are some glitches.<br> Tested in Android 2.3.3</td></tr>
   <tr><td>Tekken</td><td>SCES-00005</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Doesn't even boot to PS logo, in HW or SW rendering.</td></tr>
+  <tr><td>Tekken 2</td><td>SLUS-00213</td><td>Crash Bandicoot USA</td><td>Broken</td><td>Buggy character models in both HW and SW rendering.</td></tr>
   <tr><td>Tekken 3</td><td>SLUS-00402</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use hardware rendering for hi-res models and graphics. Minor graphic glitches in character selection screen. Press start to skip ending credits or else game will hang up.</td></tr>
   <tr><td>Thrasher : Skate and Destroy</td><td>SLUS-00935</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>The music of the first menu stops suddenly and starts again, but the game runs perfectly.</td></tr>
 <tr><td>Threads of Fate</td><td>SLUS-01019</td><td>Crash Bandicoot US</td><td>Broken</td><td>For some reason the game will automatically exit/close. After you select the character you want.</td></tr>
