@@ -61,6 +61,7 @@ This is a list of games converted with PSXperia and their playability.
  <tr><td>Final Fantasy VI</td><td>SLUS-00900</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering</td></tr>
   <tr><td>Final Fantasy VII</td><td>SCUS-94163</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering</td></tr>
 <tr><td>Final Fantasy VIII (NTSC-U)</td><td>SLUS-00892</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td></tr>
+<tr><td>Final Fantasy IX(NTSC-U)</td><td>SLUS-01251</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use software rendering. Slight slowdown and no sound during cutscenes.</td></tr>
   <tr><td>Final Fantasy Tactics</td><td>SCUS-94221</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering</td></tr> 
   <tr><td>Fire Pro Wrestling G</td><td>SLPS-02065</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use software rendering to avoid minor graphical glitches.</td></tr>
   <tr><td>G-Police - Weapons Of Justice</td><td>SCES-01920</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use HW renderer, crashes with SW. Major graphical glitches during gameplay, it's still playable with some will.</td></tr>
