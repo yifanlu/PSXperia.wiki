@@ -133,6 +133,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td></td>
 </tr>
 <tr>
+	<td>Bust-A-Move 4</td>
+	<td>SLUS-00754</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
 	<td>Buster Bros. Collection</td>
 	<td>SLUS-00208</td>
 	<td>Crash Bandicoot USA</td>
