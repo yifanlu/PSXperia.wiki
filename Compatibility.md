@@ -906,8 +906,8 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Perfect with HW rendering. Never tried SW rendering.</td>
 </tr>
 <tr>
-	<td>Tales of Destiny II</td>
-	<td>SLUS-01355 (disc 1)<br>SLUS-01367 (disc 2)<br>SLUS-01368 (disc 3)</td>
+	<td>Tales of Destiny II (Disc 1-3)</td>
+	<td>SLUS-01355<br>SLUS-01367<br>SLUS-01368</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
 	<td>Also know as Tales of Eternia. SW-render value must be "true" to play it perfectly. If the value is "false", still playable but there are some glitches.</td>
