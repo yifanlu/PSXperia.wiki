@@ -242,7 +242,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-00619</td>
 	<td>Crash Bandicoot EU</td>
 	<td>Perfect</td>
-	<td>Use software rendering</td>
+	<td>Use software rendering. Works with HW rendering but with some graphical artefacts.</td>
 </tr>
 <tr>
 	<td>Die Hard Trilogy 2</td>
@@ -373,7 +373,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SCUS-94163</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
-	<td>Use software rendering</td>
+	<td>Use software rendering. Works with HW rendering but with some graphical artefacts.</td>
 </tr>
 <tr>
 	<td>Final Fantasy VIII</td>
@@ -606,6 +606,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>I haven't tried SW rendering, the game runs flawlessly with HW rendering.</td>
 </tr>
 <tr>
+	<td>Legend of Mana</td>
+	<td>SLUS-01013</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>Use software rendering. Works with HW rendering but with some graphical artefacts.</td>
+</tr>
+<tr>
 	<td>Lunar: Silver Star Story Complete</td>
 	<td>SLUS-00628</td>
 	<td>Crash Bandicoot USA</td>
@@ -836,8 +843,15 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Perfect with HW rendering. Never tried SW rendering.</td>
 </tr>
 <tr>
-	<td>Resident Evil 2 (Disc 1)</td>
-	<td>SLES-00972</td>
+	<td>Resident Evil 2 (Disc 1-2)</td>
+	<td>SLUS-00421, SLUS-00592</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Resident Evil 3: Nemesis</td>
+	<td>SLUS-00923</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
 	<td></td>
