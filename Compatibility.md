@@ -13,20 +13,104 @@ This is a list of games converted with PSXperia and their playability.
 
 ## List
 <table>
-  <tr><th>Game Name</th><th>Title ID</th><th>Source APK</th><th>Status</th><th>Notes</th></tr>
-<tr><td>Abe's Oddysee (Oddworld)</td><td>SLUS-00190</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>  
-<tr><td>Ace Combat 2</td><td>SCES-00699</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Some video glitches. Use software rendering</td></tr>
-<tr><td>Alundra</td><td>SLES-01256</td><td>Crash Bandicoot EU</td><td>Playable</td><td>Graphical glitches in message boxes and sometimes during the game itself, seems to work perfectly using sw rendering
-<tr><td>Alundra 2 - A New Legend Begins</td><td>SLUS-01017</td><td>Crash Bandicoot USA</td><td>Perfect</td></tr></td></tr>
-<tr><td>Anna Kournikova's Smash Court Tennis</td><td>SLES-01833</td><td>Crash Bandicoot EU</td><td>Broken</td><td>Game is fine the characters are pixelated unplayable with SW</td></tr>
-<tr><td>Ape Escape</td><td>SCUS-94423</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Funny thumbstick sensitivity and can't press L3 or R3.</td></tr>
-<tr><td>Arc the Lad</td><td>SLUS-01224</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
-<tr><td>Arc the Lad II</td><td>SLUS-01252</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering.
-<tr><td>Bloody Roar II</td><td>SCUS-94424</td><td>Crash Bandicoot USA</td><td>Broken</td><td>No models with out Software Rending.  Runs very slow with software rendering.  (Frame Skip tried, still to slow to be playable)
-<tr><td>Bomberman World</td><td>SLUS-00680</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>
-<tr><td>Breath of Fire III</td><td>SLUS-00422</td><td>Crash Bandicoot USA</td><td>Playble</td><td>Screen blacks out on random frames during character movement. (Runs perfect with Software Rendering.)</td></tr>
-<tr><td>Breath of Fire IV</td><td>SLUS-01324</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>Use Software Rendering
-<tr><td>Broken Sword: The Shadow of the Templars</td><td>SLUS-00484</td><td>Crash Bandicoot USA</td><td>Playable</td><td>Use Software Rendering. Animations sped up. Some dialogue is skipped. Timed puzzles may be impossible to pass.</td></tr>
+<tr>
+	<th>Game Name</th>
+	<th>Title ID</th>
+	<th>Source APK</th>
+	<th>Status</th>
+	<th>Notes</th>
+</tr>
+<tr>
+	<td>Abe's Oddysee (Oddworld)</td>
+	<td>SLUS-00190</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Ace Combat 2</td>
+	<td>SCES-00699</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Playable</td>
+	<td>Some video glitches. Use software rendering</td>
+</tr>
+<tr>
+	<td>Alundra</td>
+	<td>SLES-01256</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Playable</td>
+	<td>Graphical glitches in message boxes and sometimes during the game itself, seems to work perfectly using sw rendering</td>
+</tr>
+<tr>
+	<td>Alundra 2 - A New Legend Begins</td>
+	<td>SLUS-01017</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Anna Kournikova's Smash Court Tennis</td>
+	<td>SLES-01833</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Broken</td>
+	<td>Game is fine the characters are pixelated unplayable with SW</td>
+</tr>
+<tr>
+	<td>Ape Escape</td>
+	<td>SCUS-94423</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Funny thumbstick sensitivity and can't press L3 or R3.</td>
+</tr>
+<tr>
+	<td>Arc the Lad</td>
+	<td>SLUS-01224</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>Use Software Rendering.</td>
+</tr>
+<tr>
+	<td>Arc the Lad II</td>
+	<td>SLUS-01252</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>Use Software Rendering.</td>
+</tr>
+<tr>
+	<td>Bloody Roar II</td>
+	<td>SCUS-94424</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>No models with out Software Rending. Runs very slow with software rendering. Frame Skip tried, still to slow to be playable.</td>
+</tr>
+<tr>
+	<td>Bomberman World</td>
+	<td>SLUS-00680</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Breath of Fire III</td>
+	<td>SLUS-00422</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playble</td>
+	<td>Screen blacks out on random frames during character movement. (Runs perfect with Software Rendering.)</td>
+</tr>
+<tr>
+	<td>Breath of Fire IV</td>
+	<td>SLUS-01324</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>Use Software Rendering</td>
+</tr>
+<tr>
+	<td>Broken Sword: The Shadow of the Templars</td>
+	<td>SLUS-00484</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Use Software Rendering. Animations sped up. Some dialogue is skipped. Timed puzzles may be impossible to pass.</td>
+</tr>
 <tr><td>Bushido Blade 2</td><td>SLUS-00663</td><td>Crash Bandicoot USA</td><td>Perfect</td><td>
 <tr><td>Bust-A-Groove</td><td>SCUS-94263</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
 <tr><td>Bust-A-Groove 2</td><td>SLUS-01159</td><td>Crash Bandicoot USA</td><td>Perfect</td><td></td></tr>
