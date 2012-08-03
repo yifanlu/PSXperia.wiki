@@ -224,13 +224,6 @@ This is a list of games converted with PSXperia and their playability.
 	<td></td>
 </tr>
 <tr>
-	<td>The Grinch</td>
-	<td>SLUS-01197</td>
-	<td>Crash Bandicoot USA</td>
-	<td>Playable</td>
-	<td>Renders the floor poorly/in visibly broken blocks. Same with software rendering.</td>
-</tr>
-<tr>
 	<td>Diablo</td>
 	<td>SLUS-00619</td>
 	<td>Crash Bandicoot EU</td>
@@ -458,6 +451,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
 	<td>Use HW rendering, crashes with SW. There's no music in the main menu, logos on the main menu are somewhat ruined and cars' radios are mute. Maybe the emulator doesn't support CDXA tracks? Everything else works good.</td>
+</tr>
+<tr>
+	<td>The Grinch</td>
+	<td>SLUS-01197</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Renders the floor poorly/in visibly broken blocks. Same with software rendering.</td>
 </tr>
 <tr>
 	<td>Gundam Battle Assault</td>
