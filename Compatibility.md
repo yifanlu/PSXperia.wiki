@@ -889,7 +889,21 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-00297</td>
 	<td>Crash Bandicoot EU</td>
 	<td>Perfect</td>
-	<td>Use software rendering. With HW rendering the graphics are garbled becomes unplayable.</td>
+	<td>Use software rendering. With HW rendering the graphics are garbled and becomes unplayable.</td>
+</tr>
+<tr>
+	<td>Star Wars: Demolition</td>
+	<td>SLUS-01183, SLES-00585</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>Gets as far as the menu screen, then crashes. As a result of it being a multi-track ISO.</td>
+</tr>
+<tr>
+	<td>Star Wars: Episode I The Phantom Menace</td>
+	<td>SLUS-00884, SLES-02037</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>Black screen for 30 seconds before it eventually crashes.</td>
 </tr>
 <tr>
 	<td>Suikoden</td>
