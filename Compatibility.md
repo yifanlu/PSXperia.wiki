@@ -749,7 +749,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-00005, SLES-00049</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Broken</td>
-	<td>As with other multi-track ISOs, the emulator isn't provided the information nessesary to play the game. Freezes at the intro screen.</td>
+	<td>As with other multi-track ISOs, the emulator isn't provided the information nessesary to play the game and so freezes at the intro screen.</td>
 </tr>
 <tr>
 	<td>Raystorm</td>
