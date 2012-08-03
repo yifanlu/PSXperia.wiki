@@ -903,7 +903,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-00884, SLES-02037</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Broken</td>
-	<td>Black screen for 30 seconds before it eventually crashes.</td>
+	<td>Black screen for 30 seconds before it crashes.</td>
 </tr>
 <tr>
 	<td>Suikoden</td>
