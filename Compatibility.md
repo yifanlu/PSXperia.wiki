@@ -112,6 +112,20 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Use Software Rendering. Animations sped up. Some dialogue is skipped. Timed puzzles may be impossible to pass.</td>
 </tr>
 <tr>
+	<td>Bugs Bunny & Taz: Time Busters</td>
+	<td>SLUS-01144</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Bugs Bunny: Lost in Time</td>
+	<td>SLUS-00838</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
 	<td>Bushido Blade 2</td>
 	<td>SLUS-00663</td>
 	<td>Crash Bandicoot USA</td>
@@ -264,6 +278,20 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot USA</td>
 	<td>Broken</td>
 	<td>Doesn't even boot, with or without SW rendering.</td>
+</tr>
+<tr>
+	<td>Disney's Aladdin in Nasira's Revenge</td>
+	<td>SCUS-94569</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Plays the first couple of seconds of audio track, then loops. Same problem with software rendering. Mute the sound is the only fix.</td>
+</tr>
+<tr>
+	<td>Disney's Donald Duck: Goin' Quackers</td>
+	<td>SLUS-01242</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
 </tr>
 <tr>
 	<td>Disney's Hercules</td>
@@ -492,7 +520,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-01115</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
-	<td>Some video glitches. Use software Rendering to fix most of them. Either way, renders the floor poorly/in visibly broken blocks.</td>
+	<td>Some video glitches. Use software Rendering to fix most of them. Renders the floor poorly/in visibly broken blocks either way.</td>
 </tr>
 <tr>
 	<td>Hexen</td>
@@ -585,11 +613,25 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Use software rendering</td>
 </tr>
 <tr>
+	<td>M&M's Shell Shocked</td>
+	<td>SLUS-01306</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
 	<td>Macross VF-X2 [NTSC-J]</td>
 	<td>SLPS-02237</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
 	<td>Intro and FMV's display glitches.</td>
+</tr>
+<tr>
+	<td>Monsters, Inc. Scream Team</td>
+	<td>SCUS-94635</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Renders the floor poorly/in visibly broken blocks. Same with software rendering.</td>
 </tr>
 <tr>
 	<td>Mortal Kombat 4</td>
@@ -710,6 +752,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Minor Glitches when going screen to screen</td>
 </tr>
 <tr>
+	<td>Pac-Man World</td>
+	<td>SLUS-00439</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
 	<td>PaRappa The Rapper</td>
 	<td>SLPS-00743</td>
 	<td>Crash Bandicoot EU</td>
@@ -808,6 +857,27 @@ This is a list of games converted with PSXperia and their playability.
 	<td></td>
 </tr>
 <tr>
+	<td>Rugrats: Search for Reptar</td>
+	<td>SLUS-00650</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Rugrats in Paris</td>
+	<td>SLUS-01116</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Rugrats Studio Tour</td>
+	<td>SLUS-00880</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
 	<td>Samurai Deeper Kyo [NTSC-J]</td>
 	<td>SLPS-03506</td>
 	<td>Crash Bandicoot USA</td>
@@ -834,6 +904,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot US</td>
 	<td>Perfect</td>
 	<td>Use software rendering. Minor graphical glitches.</td>
+</tr>
+<tr>
+	<td>South Park</td>
+	<td>SLUS-00936</td>
+	<td>Crash Bandicoot US</td>
+	<td>Playable</td>
+	<td>Intro to the game and the game menu flash rapidly with HW rendering. Fixed with software rendering. Renders the floor poorly/in visibly broken blocks either way.</td>
 </tr>
 <tr>
 	<td>Speedball 2100</td>
@@ -1004,6 +1081,41 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Some dialogue audio cuts off and background music glitches. Also, minor graphical glitches. Software Rendering makes it worse.</td>
 </tr>
 <tr>
+	<td>Tomb Raider</td>
+	<td>SLUS-00152</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>As with other multi-track ISOs, the emulator isn't provided the information nessesary to play the game and so it freezes.</td>
+</tr>
+<tr>
+	<td>Tomb Raider II</td>
+	<td>SLUS-00437</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>Same problem as above.</td>
+</tr>
+<tr>
+	<td>Tomb Raider III: Adventures of Lara Croft</td>
+	<td>SLUS-00691</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Tomb Raider: The Last Revelation</td>
+	<td>SLUS-00885</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
+	<td>Tomb Raider Chronicles</td>
+	<td>SLUS-01311</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
+<tr>
 	<td>Tony Hawk's Pro Skater 4</td>
 	<td>SLUS-01485</td>
 	<td>Crash Bandicoot USA</td>
@@ -1044,6 +1156,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot EU</td>
 	<td>Playable</td>
 	<td>Some video glitches. Use software Rendering</td>
+<tr>
+<tr>
+	<td>Vegas Casino</td>
+	<td>SLES-02918</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td></td>
 <tr>
 <tr>
 	<td>Warcraft II: The Dark Saga</td>
