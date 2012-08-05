@@ -773,6 +773,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td></td>
 </tr>
 <tr>
+	<td>Persona - Revelations</td>
+	<td>SLUS-00339</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>SW-render must be enable to play it perfectly.</td>
+</tr>
+<tr>
 	<td>Persona 2 - Tsumi(Sin)</td>
 	<td>SLPS-02100</td>
 	<td>Crash Bandicoot USA</td>
