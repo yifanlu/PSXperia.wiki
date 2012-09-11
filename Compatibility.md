@@ -101,7 +101,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Breath of Fire III</td>
 	<td>SLUS-00422</td>
 	<td>Crash Bandicoot USA</td>
-	<td>Playble</td>
+	<td>Playable</td>
 	<td>Screen blacks out on random frames during character movement. (Runs perfect with Software Rendering.)</td>
 </tr>
 <tr>
