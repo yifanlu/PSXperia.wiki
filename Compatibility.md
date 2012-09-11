@@ -77,6 +77,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Use Software Rendering.</td>
 </tr>
 <tr>
+	<td>Azure Dreams</td>
+	<td>SLUS-00614</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Playable</td>
+	<td>Use Software Rendering and frameskip. Or you'll get glitchy FMVs</td>
+</tr>
+<tr>
 	<td>Bloody Roar II</td>
 	<td>SCUS-94424</td>
 	<td>Crash Bandicoot USA</td>
@@ -426,6 +433,13 @@ This is a list of games converted with PSXperia and their playability.
 </tr>
 <tr>
 	<td>Gran Turismo</td>
+	<td>SCUS-94194</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Perfect</td>
+	<td>BGM sometimes lose sync</td>
+</tr>
+<tr>
+	<td>Gran Turismo</td>
 	<td>SLES-02380</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
@@ -535,7 +549,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Perfect</td>
 	<td></td>
 </tr>
-<tr>
+</tr>
+	<tr><td>Hoshigami: Ruining Blue Earth</td>
+	<td>SLUS-01375</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Perfect</td>
+	<td></td>
+</tr><tr>
 	<td>Hot Wheels: Extreme Racing</td>
 	<td>SLUS-01293</td>
 	<td>Crash Bandicoot EU</td>
@@ -604,6 +624,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
 	<td>I haven't tried SW rendering, the game runs flawlessly with HW rendering.</td>
+</tr>
+<tr>
+	<td>Legend Of Legaia</td>
+	<td>SCUS-94254</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Perfect</td>
+	<td></td>
 </tr>
 <tr>
 	<td>Legend of Mana</td>
@@ -757,6 +784,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot EU</td>
 	<td>Playable</td>
 	<td>Minor Glitches when going screen to screen</td>
+</tr>
+<tr>
+	<td>NGEN Racing</td>
+	<td>SLUS-01155</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Playable</td>
+	<td>After conversion, I get a ~60MiB zpak from a ~580MiB image file, because the converter somehow strips the CDDA tracks</td>
 </tr>
 <tr>
 	<td>Pac-Man World</td>
@@ -1032,6 +1066,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Perfect with HW rendering. Never tried SW rendering.</td>
 </tr>
 <tr>
+	<td>Tail Concerto</td>
+	<td>SLUS-00660</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Playable</td>
+	<td>Use Software Rendering, or you'll get glitchy FMVs.</td>
+</tr>
+<tr>
 	<td>Tales of Destiny II (Disc 1-3)</td>
 	<td>SLUS-01355<br>SLUS-01367<br>SLUS-01368</td>
 	<td>Crash Bandicoot USA</td>
@@ -1178,6 +1219,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Playable</td>
 	<td>Some video glitches. Use software Rendering</td>
 <tr>
+<tr>
+	<td>Valkyrie Profile (Discs 1 & 2)</td>
+	<td>SLUS-01156 & SLUS-01179</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Playable</td>
+	<td>BGM, SFX and FMVs plays fine, but there are heavy and annoying voice FX glitches, recommended to disable sound.</td>
+</tr>
 <tr>
 	<td>Vegas Casino</td>
 	<td>SLES-02918</td>
