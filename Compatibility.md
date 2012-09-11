@@ -81,7 +81,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-00614</td>
 	<td>Crash Bandicoot EU</td>
 	<td>Playable</td>
-	<td>Use Software Rendering and frameskip. Or you'll get glitchy FMVs</td>
+	<td>Use Software Rendering and frameskip, or you'll get glitchy FMVs</td>
 </tr>
 <tr>
 	<td>Bloody Roar II</td>
