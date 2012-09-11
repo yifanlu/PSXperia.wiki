@@ -426,13 +426,6 @@ This is a list of games converted with PSXperia and their playability.
 </tr>
 <tr>
 	<td>Gran Turismo</td>
-	<td>SLES-02380</td>
-	<td>Crash Bandicoot EU</td>
-	<td>Perfect</td>
-	<td>So Addictive!</td>
-</tr>
-<tr>
-	<td>Gran Turismo</td>
 	<td>SCUS-94194</td>
 	<td>Crash Bandicoot EU</td>
 	<td>Perfect</td>
@@ -441,9 +434,9 @@ This is a list of games converted with PSXperia and their playability.
 <tr>
 	<td>Gran Turismo</td>
 	<td>SLES-02380</td>
-	<td>Crash Bandicoot USA</td>
+	<td>Crash Bandicoot EU</td>
 	<td>Perfect</td>
-	<td>Analog Works!</td>
+	<td>So Addictive!</td>
 </tr>
 <tr>
 	<td>Gran Turismo</td>
