@@ -1251,7 +1251,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Wipeout 3</td>
 	<td>SLUS-00865</td>
 	<td>Crash Bandicoot USA</td>
-	<td>Playble</td>
+	<td>Playable</td>
 	<td>No Music.</td>
 </tr>
 <tr>
