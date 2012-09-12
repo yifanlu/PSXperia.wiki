@@ -783,7 +783,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-01155</td>
 	<td>Crash Bandicoot EU</td>
 	<td>Playable</td>
-	<td>After conversion, I get a ~60MiB zpak from a ~580MiB image file, because the converter somehow strips the CDDA tracks</td>
+	<td>After conversion, I get a ~60MiB zpak from a ~580MiB image file, because the converter somehow strips the CDDA tracks, so you get no sound in-game, BGM in menus plays fine.</td>
 </tr>
 <tr>
 	<td>Pac-Man World</td>
