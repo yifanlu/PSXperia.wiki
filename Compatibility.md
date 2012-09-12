@@ -800,13 +800,6 @@ This is a list of games converted with PSXperia and their playability.
 	<td></td>
 </tr>
 <tr>
-	<td>Persona - Revelations</td>
-	<td>SLUS-00339</td>
-	<td>Crash Bandicoot USA</td>
-	<td>Perfect</td>
-	<td>SW-render must be enable to play it perfectly.</td>
-</tr>
-<tr>
 	<td>Persona 2 - Tsumi(Sin)</td>
 	<td>SLPS-02100</td>
 	<td>Crash Bandicoot USA</td>
@@ -889,6 +882,20 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
 	<td></td>
+</tr>
+<tr>
+	<td>Revelation Series: Persona</td>
+	<td>SLUS-00339</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>SW-render must be enabled to play it perfectly.</td>
+</tr>
+<tr>
+	<td>Revelation Series: Persona</td>
+	<td>SLUS-00339</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Broken</td>
+	<td>Crashes randomly after ~2 minutes in city map. Software Rendering doesn't fix this.</td>
 </tr>
 <tr>
 	<td>Ridge Racer 4</td>
