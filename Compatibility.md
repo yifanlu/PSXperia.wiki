@@ -1070,7 +1070,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-00660</td>
 	<td>Crash Bandicoot EU</td>
 	<td>Playable</td>
-	<td>Use Software Rendering, or you'll get glitchy FMVs.</td>
+	<td>Use Software Rendering, or you'll get glitchy FMVs. Some glitches appears randomly in text boxes.</td>
 </tr>
 <tr>
 	<td>Tales of Destiny II (Disc 1-3)</td>
