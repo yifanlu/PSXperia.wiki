@@ -84,7 +84,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Use Software Rendering and frameskip, or you'll get glitchy FMVs</td>
 </tr>
 <tr>
-	<td>Bloody Roar 2(PAL)</td>
+	<td>Bloody Roar 2 (PAL)</td>
 	<td>SLES-01722</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
