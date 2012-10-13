@@ -1053,7 +1053,7 @@ This is a list of games converted with PSXperia and their playability.
 </tr>
 <tr>
 	<td>Street Fighter Alpha 3</td>
-	<td>SLUS-00292</td>
+	<td>SLUS-00821</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
 	<td>Runs well but feels slower.</td>
