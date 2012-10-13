@@ -1185,8 +1185,22 @@ This is a list of games converted with PSXperia and their playability.
 	<td></td>
 </tr>
 <tr>
-	<td>Tony Hawk's Pro Skater 4</td>
-	<td>SLUS-01485</td>
+	<td>Tony Hawk's Pro Skater 2</td>
+	<td>SLUS-01419</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>Boots up, but 3D models are completely broken, unplayable even with some will. Tested with HW and SW rendering.</td>
+</tr>
+<tr>
+	<td>Tony Hawk's Pro Skater 2</td>
+	<td>SLUS-01066</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>Boots up, but 3D models are completely broken, unplayable even with some will. Tested with HW and SW rendering.</td>
+</tr>
+<tr>
+	<td>Tony Hawk's Pro Skater 3</td>
+	<td>SLUS-01419</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Broken</td>
 	<td>Boots up, but 3D models are completely broken, unplayable even with some will. Tested with HW and SW rendering.</td>
