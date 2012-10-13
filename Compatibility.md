@@ -1045,11 +1045,18 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Black screen for 30 seconds before it crashes.</td>
 </tr>
 <tr>
-	<td>Suikoden</td>
+	<td>Spyro the Dragon</td>
+	<td>SCUS-98228</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>HW rendering works fine. Haven't needed to test software.</td>
+</tr>
+<tr>
+	<td>Street Fighter Alpha 3</td>
 	<td>SLUS-00292</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
-	<td>Runs perfectly on HW Rendering, but sound is shot.</td>
+	<td>Runs well but feels slower.</td>
 </tr>
 <tr>
 	<td>Suikoden II</td>
