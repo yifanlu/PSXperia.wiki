@@ -35,6 +35,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Some video glitches. Use software rendering</td>
 </tr>
 <tr>
+	<td>Ace Combat 3 (PAL)</td>
+	<td>SCES-02066</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>Game freezes at language selection. Crashes at start with SW-Rendering.</td>
+</tr>
+<tr>
 	<td>Alundra</td>
 	<td>SLES-01256</td>
 	<td>Crash Bandicoot EU</td>
