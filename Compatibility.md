@@ -266,6 +266,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Use software rendering. Works with HW rendering but with some graphical artefacts.</td>
 </tr>
 <tr>
+	<td>Demo One V7 (PAL)</td>
+	<td>PBPX-95008</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>Working flawless even without SW-Rendering.</td>
+</tr>
+<tr>
 	<td>Die Hard Trilogy 2</td>
 	<td>SLES-02746</td>
 	<td>Crash Bandicoot EU</td>
