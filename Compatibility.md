@@ -252,9 +252,9 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Some minor glitches in Adventure Mode -- Aku Aku's mouth doesn't move when talking, same with SW rendering. I Haven't tested the game too much, maybe some issues could come out while playing it.</td>
 </tr>
 <tr>
-	<td>The Crow: City of Angels</td>
-	<td>SLES-00279</td>
-	<td>Crash Bandicoot EU</td>
+	<td>Demo One V7 (PAL)</td>
+	<td>PBPX-95008</td>
+	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
 	<td></td>
 </tr>
@@ -264,13 +264,6 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot EU</td>
 	<td>Perfect</td>
 	<td>Use software rendering. Works with HW rendering but with some graphical artefacts.</td>
-</tr>
-<tr>
-	<td>Demo One V7 (PAL)</td>
-	<td>PBPX-95008</td>
-	<td>Crash Bandicoot USA</td>
-	<td>Perfect</td>
-	<td>Working flawless even without SW-Rendering.</td>
 </tr>
 <tr>
 	<td>Die Hard Trilogy 2</td>
@@ -1134,6 +1127,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
 	<td>Use software rendering. Minor graphic glitches in character selection screen. Press start to skip ending credits or else game will hang up. Use hardware rendering for hi-res models and graphics, with the problem that the game crashes at the end of each fight.</td>
+</tr>
+<tr>
+	<td>The Crow: City of Angels</td>
+	<td>SLES-00279</td>
+	<td>Crash Bandicoot EU</td>
+	<td>Perfect</td>
+	<td></td>
 </tr>
 <tr>
 	<td>Thrasher : Skate and Destroy</td>
