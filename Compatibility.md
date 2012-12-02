@@ -541,7 +541,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-01115</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
-	<td>Some video glitches. Use software Rendering to fix most of them. Renders the floor poorly/in visibly broken blocks either way.</td>
+	<td>Use Software Rendering. Ground still renders poorly.</td>
 </tr>
 <tr>
 	<td>Hexen</td>
