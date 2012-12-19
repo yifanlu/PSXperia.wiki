@@ -1311,6 +1311,12 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Does not get past loading screen.</td>
 </tr>
 <tr>
+	<td>WWF Smackdown! 2 - Know Your Role</td>
+	<td>SLUS-01234</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+</tr>
+<tr>
 	<td>Xenogears</td>
 	<td>SLUS-00664GH</td>
 	<td>Crash Bandicoot USA</td>
