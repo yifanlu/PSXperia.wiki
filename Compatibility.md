@@ -245,11 +245,11 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Some minor glitches in intro and menu -- Aku Aku's mouth doesn't move when talking. SAVE OFTEN! There is a bug that causes the memory card to go missing. Quit the game completely and reload last save to fix(adventure).</td>
 </tr>
 <tr>
-	<td>Crash Team Racing</td>
+	<td>Crash Team Racing (PAL)</td>
 	<td>SCES-02105</td>
 	<td>Crash Bandicoot USA</td>
-	<td>Playable</td>
-	<td>Some minor glitches in Adventure Mode -- Aku Aku's mouth doesn't move when talking, same with SW rendering. I Haven't tested the game too much, maybe some issues could come out while playing it.</td>
+	<td>Perfect</td>
+	<td>Few minor glitches in Adventure Mode -- Aku Aku's mouth doesn't move when talking, same with SW-Rendering.</td>
 </tr>
 <tr>
 	<td>Demo One V7 (PAL)</td>
@@ -402,6 +402,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
 	<td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td>
+</tr>
+<tr>
+	<td>Final Fantasy VIII (PAL)</td>
+	<td>SLES-02083</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>Working flawless with SW-Rendering and Frame-Skip.</td>
 </tr>
 <tr>
 	<td>Final Fantasy IX(NTSC-U)</td>
@@ -680,6 +687,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot EU</td>
 	<td>Perfect</td>
 	<td></td>
+</tr>
+<tr>
+	<td>Mortal Kombat Trilogy (PAL)</td>
+	<td>SLES-00528</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Slow on HW-Rendering. Working flawless with SW-Rendering and Frame-Skip,with slight graphical glitches.</td>
 </tr>
 <tr>
 	<td>MegaMan 8</td>
@@ -973,6 +987,20 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot US</td>
 	<td>Perfect</td>
 	<td>Use software rendering. Minor graphical glitches.</td>
+</tr>
+<tr>
+	<td>Soul Blade (PAL)</td>
+	<td>SCES-00577</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Some graphical glitches with HW-Rendering. Few crashes and slowdowns.</td>
+</tr>
+<tr>
+	<td>Soul Reaver (PAL)</td>
+	<td>SLES-02027</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>Black screen with both renderings.</td>
 </tr>
 <tr>
 	<td>South Park</td>
