@@ -912,28 +912,28 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crashes randomly after ~2 minutes in city map. Software Rendering doesn't fix this.</td>
 </tr>
 <tr>
-	<td>Ridge Racer 4</td>
+	<td>Ridge Racer Type 4</td>
 	<td>SCES-01706</td>
 	<td>Crash Bandicoot EU</td>
 	<td>Playable</td>
 	<td>Some video glitches. Use software Rendering</td>
 </tr>
 <tr>
-	<td>Rival Schools United by Fate [Evolution Disc]</td>
+	<td>Rival Schools United By Fate [Evolution Disc]</td>
 	<td>SLUS-00771</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
 	<td></td>
 </tr>
 <tr>
-	<td>Rugrats: Search for Reptar</td>
+	<td>Rugrats: Search For Reptar</td>
 	<td>SLUS-00650</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
 	<td></td>
 </tr>
 <tr>
-	<td>Rugrats in Paris</td>
+	<td>Rugrats In Paris</td>
 	<td>SLUS-01116</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
