@@ -693,7 +693,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLES-00528</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
-	<td>Slow on HW-Rendering. Working flawless with SW-Rendering and Frame-Skip,with slight graphical glitches.</td>
+	<td>Slow on HW-Rendering. Working flawless with SW-Rendering and Frame-Skip, with slight graphical glitches.</td>
 </tr>
 <tr>
 	<td>MegaMan 8</td>
