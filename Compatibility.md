@@ -231,7 +231,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td></td>
 </tr>
 <tr>
-	<td>Crash Bash</td>
+	<td>Crash Bash (PAL)</td>
 	<td>SCES-02834</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
@@ -249,7 +249,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SCES-02105</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
-	<td>Few minor glitches in Adventure Mode -- Aku Aku's mouth doesn't move when talking, same with SW-Rendering.</td>
+	<td></td>
 </tr>
 <tr>
 	<td>Demo One V7 (PAL)</td>
