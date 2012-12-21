@@ -1,7 +1,7 @@
 This is a list of games converted with PSXperia and their playability.
 
 ## Format
-**Game Name**: Try to keep the list alphabetized using the game name
+**Game Name**: Try to keep the list alphabetized using the game name.
 
 **Title ID**: Find it here: http://www.sonyindex.com/, make sure you choose the right region. You can also have the same game name but different title ids if they're ripped from different regions.
 
