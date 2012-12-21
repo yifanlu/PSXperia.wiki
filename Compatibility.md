@@ -483,23 +483,9 @@ This is a list of games converted with PSXperia and their playability.
 <tr>
 	<td>Grand Theft Auto</td>
 	<td>SLES-00032</td>
-	<td>Crash Bandicoot EU</td>
-	<td>Broken</td>
-	<td>Will not get past first loading screen</td>
-</tr>
-<tr>
-	<td>Grand Theft Auto</td>
-	<td>SLES-00032</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Broken</td>
 	<td>Doesn't even boot.</td>
-</tr>
-<tr>
-	<td>Grand Theft Auto 2</td>
-	<td>SLES-01404</td>
-	<td>Crash Bandicoot EU</td>
-	<td>Perfect</td>
-	<td></td>
 </tr>
 <tr>
 	<td>Grand Theft Auto 2</td>
