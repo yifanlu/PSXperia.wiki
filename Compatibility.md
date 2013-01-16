@@ -105,6 +105,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>No models with out Software Rending. Runs very slow with software rendering. Frame Skip tried, still to slow to be playable.</td>
 </tr>
 <tr>
+	<td>Bomberman Fantasy Race</td>
+	<td>SLUS-00823</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Some graphical glitches even with Software Rendering, but the only really annoying is the invisible menu after the end of a race.</td>
+</tr>
+<tr>
 	<td>Bomberman World</td>
 	<td>SLUS-00680</td>
 	<td>Crash Bandicoot USA</td>
