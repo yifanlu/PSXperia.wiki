@@ -280,6 +280,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td></td>
 </tr>
 <tr>
+	<td>Digimon World</td>
+	<td>SLUS-01032</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>The game runs a bit slow, with a few fps drops...</td>
+</tr>
+<tr>
 	<td>Digimon World 3</td>
 	<td>SLUS-01436</td>
 	<td>Crash Bandicoot USA</td>
