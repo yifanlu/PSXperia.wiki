@@ -140,6 +140,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Use Software Rendering. Animations sped up. Some dialogue is skipped. Timed puzzles may be impossible to pass.</td>
 </tr>
 <tr>
+	<td>Broken Sword II: The Smoking Mirror</td>
+	<td>SLUS-00812</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>Boots, but will not run correctly with either SW or HW rendering. Unplayable.</td>
+</tr>
+<tr>
 	<td>Bugs Bunny & Taz: Time Busters</td>
 	<td>SLUS-01144</td>
 	<td>Crash Bandicoot USA</td>
