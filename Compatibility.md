@@ -647,6 +647,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>I haven't tried SW rendering, the game runs flawlessly with HW rendering.</td>
 </tr>
 <tr>
+	<td>Legend Of Dragoon</td>
+	<td>SCUS-94491</td>
+	<td>Crash Bandicoot US</td>
+	<td>Playable</td>
+	<td>Graphical glitches in menus, can make menus hard or impossible to read. Same with either SW or HW rendering.</td>
+</tr>
+<tr>
 	<td>Legend Of Legaia</td>
 	<td>SCUS-94254</td>
 	<td>Crash Bandicoot EU</td>
