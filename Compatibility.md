@@ -348,6 +348,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot EU</td>
 	<td>Playable</td>
 	<td>Some video glitches. Use software Rendering</td>
+</tr>
 <tr>
 	<td>Driver</td>
 	<td>SLES-01977</td>
@@ -355,6 +356,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Playable</td>
 	<td>Lags just a bit in harsh situations with HW rendering, but it could be an original game flaw. Crashes @ "verifying Memory Cards" message on SW Rendering.</td>
 </tr> 
+<tr>
+	<td>Driver</td>
+	<td>SLUS-00842</td>
+	<td>Crash Bandicoot US</td>
+	<td>Perfect</td>
+	<td></td>
+</tr>
 <tr>
 	<td>Echo Night</td>
 	<td>SLUS-00820</td>
@@ -486,6 +494,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
 	<td>With HW rendering analog Works, but music isn't played in options, during races, in arcade mode and language menu & cars lights doesn't work. With SW rendering cars lights work, but there aren't imporovements for the music.</td>
+</tr>
+<tr>
+	<td>Gran Turismo 2 (Simulation Mode)</td>
+	<td>SCUS-94455</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>Use Software Rendering. Broken if not used.</td>
 </tr>
 <tr>
 	<td>Gran Turismo 2 (Simulation Mode)</td>
@@ -624,6 +639,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot EU</td>
 	<td>Playable</td>
 	<td>Some corruption on videos. Use software rendering</td>
+</tr>
+<tr>
+	<td>Jet Moto 2</td>
+	<td>SCUS-94167</td>
+	<td>Crash Bandicoot US</td>
+	<td>Perfect</td>
+	<td></td>
 </tr>
 <tr>
 	<td>Jumping Flash!</td>
