@@ -1116,6 +1116,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Black screen for 30 seconds before it crashes.</td>
 </tr>
 <tr>
+	<td>Star Wars: Episode I Jedi Power Battles</td>
+	<td>SLES-02611</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>Couldn't find a functional rip/ISO of the English USA/EU version of the game... had to settle with a spanish one</td>
+</tr>
+<tr>
 	<td>Spyro the Dragon</td>
 	<td>SCUS-98228</td>
 	<td>Crash Bandicoot USA</td>
