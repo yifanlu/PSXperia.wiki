@@ -266,6 +266,41 @@ This is a list of games converted with PSXperia and their playability.
 	<td></td>
 </tr>
 <tr>
+	<td>Dance Dance Revolution 2nd Mix</td>
+	<td>SLPM-86252</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>In both HW and SW rendering, no music plays when stepcharts appears in both Game Mode and Training Mode</td>
+</tr>
+<tr>
+	<td>Dance Dance Revolution 3rd Mix</td>
+	<td>SLPM-86370</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>In both HW and SW rendering, no music plays when stepcharts appears in both Game Mode and Training Mode</td>
+</tr>
+<tr>
+	<td>Dance Dance Revolution 4th Mix</td>
+	<td>SLPM-86752</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>In both HW and SW rendering, no music plays when stepcharts appears in both Game Mode and Training Mode</td>
+</tr>
+<tr>
+	<td>Dance Dance Revolution Extra Mix</td>
+	<td>SLPM-86831</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>In both HW and SW rendering, no music plays when stepcharts appears in both Game Mode and Training Mode</td>
+</tr>
+<tr>
+	<td>Dance Dance Revolution 5th Mix</td>
+	<td>SLPM-86897</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>In both HW and SW rendering, no music plays when stepcharts appears in both Game Mode and Training Mode</td>
+</tr>
+<tr>
 	<td>Demo One V7 (PAL)</td>
 	<td>PBPX-95008</td>
 	<td>Crash Bandicoot USA</td>
@@ -1120,7 +1155,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLES-02611</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
-	<td>Couldn't find a functional rip/ISO of the English USA/EU version of the game... had to settle with a spanish one</td>
+	<td>Use HW rendering. Couldn't find a functional rip/ISO of the English USA/EU version of the game... had to settle with a Spanish one.</td>
 </tr>
 <tr>
 	<td>Spyro the Dragon</td>
@@ -1221,7 +1256,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>For some reason the game will automatically exit/close. After you select the character you want.</td>
 </tr>
 <tr>
-	<td>Tombi!</td>
+	<td>Tomba!</td>
 	<td>SCES-01330</td>
 	<td>Crash Bandicoot EU</td>
 	<td>Perfect</td>
