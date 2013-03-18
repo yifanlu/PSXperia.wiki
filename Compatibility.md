@@ -203,6 +203,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Main character is blacked out as is the health meter</td>
 </tr>
 <tr>
+	<td>Castlevania - Symphony of the Night</td>
+	<td>SLES-00524</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>All characters (main and enemies), all health/magic/heart bars are blacked out in both HW and SW rendering...</td>
+</tr>
+<tr>
 	<td>Chrono Cross</td>
 	<td>SLUS-01041</td>
 	<td>Crash Bandicoot USA</td>
