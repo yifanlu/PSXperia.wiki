@@ -454,6 +454,12 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Broken</td>
 	<td>Locks up at loading screen</td>
 </tr>
+        <tr><td>Final Fantasy Origins</td>
+	<td>SLUS-01541</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect/Playable</td>
+	<td>Final Fantasy 1 works perfect, Final Fantasy 2 works perfect other than using the airship after paying Cid in Poft crashes the game.</td>
+</tr>
 	<tr><td>Final Fantasy VI</td>
 	<td>SLUS-00900</td>
 	<td>Crash Bandicoot USA</td>
