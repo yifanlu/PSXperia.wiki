@@ -1455,10 +1455,12 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-01234</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
+        <td></td>
+
 </tr>
 <tr>
 	<td>Xenogears</td>
-	<td>SLUS-00664GH</td>
+	<td>SLUS-00664</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
 	<td>Screen flickers during text, but so far was able to get to Doc's house.</td>
