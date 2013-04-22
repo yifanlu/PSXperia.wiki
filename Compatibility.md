@@ -1181,14 +1181,14 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Star Wars: Episode I Jedi Power Battles (PAL-FR)</td>
 	<td>SLES-02608</td>
 	<td>Crash Bandicoot USA</td>
-	<td>Perfect</td>
+	<td>Playable</td>
 	<td>Analog mode doesn't work, meaning that the Jedi player is condemned to walk unless you also press the run button...</td>
 </tr>
 <tr>
-	<td>Star Wars: Episode I Jedi Power Battles (PAL-SPA)</td>
+	<td>Star Wars: Episode I Jedi Power Battles (PAL-SP)</td>
 	<td>SLES-02611</td>
 	<td>Crash Bandicoot USA</td>
-	<td>Perfect</td>
+	<td>Playable</td>
 	<td>Analog mode doesn't work, meaning that the Jedi player is condemned to walk unless you also press the run button... </td>
 </tr>
 <tr>
