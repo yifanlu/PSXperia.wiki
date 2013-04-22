@@ -478,21 +478,35 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-00892</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
-	<td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during cutscenes either way</td>
+	<td>Artifacts during transitions and battles, but flawless with SW hack and frameskip; No sound during FMV cutscenes either way.</td>
 </tr>
 <tr>
 	<td>Final Fantasy VIII (PAL)</td>
 	<td>SLES-02083</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
-	<td>Working flawless with SW-Rendering and Frame-Skip.</td>
+	<td>Working flawless with SW-Rendering and Frame-Skip. No sound during FMV cutscenes.</td>
 </tr>
 <tr>
 	<td>Final Fantasy IX(NTSC-U)</td>
 	<td>SLUS-01251</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
-	<td>Use software rendering. Slight slowdown and no sound during cutscenes.</td>
+	<td>Use software rendering. Slight slowdown during encounter battles. No sound during FMV cutscenes. Sound effects during regular cutscenes glitch a lot (make VERY loud and annoying stutters). </td>
+</tr>
+<tr>
+	<td>Final Fantasy IX(PAL-UK)</td>
+	<td>SLES-02965</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>Black screen after PS logo boots up (copy protection). If patch is applied, game crashes after patch menu (which happens before the Squaresoft logo appears...) and phone returns to default launcher app.</td>
+</tr>
+<tr>
+	<td>Final Fantasy IX(PAL-FR)</td>
+	<td>SLUS-02966</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Black screen after PS logo boots up (copy protection). Use patch to remove copy protection. Use software rendering. Slight slowdown during encounter battles. No sound during FMV cutscenes. Sound effects during regular cutscenes glitch a lot (make VERY loud and annoying stutters). </td>
 </tr>
 <tr>
 	<td>Final Fantasy Tactics</td>
@@ -1164,11 +1178,18 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Black screen for 30 seconds before it crashes.</td>
 </tr>
 <tr>
-	<td>Star Wars: Episode I Jedi Power Battles</td>
+	<td>Star Wars: Episode I Jedi Power Battles (PAL-FR)</td>
+	<td>SLES-02608</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Perfect</td>
+	<td>Analog mode doesn't work, meaning that the Jedi player is condemned to walk unless you also press the run button...</td>
+</tr>
+<tr>
+	<td>Star Wars: Episode I Jedi Power Battles (PAL-SPA)</td>
 	<td>SLES-02611</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
-	<td>Use HW rendering. Couldn't find a functional rip/ISO of the English USA/EU version of the game... had to settle with a Spanish one.</td>
+	<td>Analog mode doesn't work, meaning that the Jedi player is condemned to walk unless you also press the run button... </td>
 </tr>
 <tr>
 	<td>Spyro the Dragon</td>
@@ -1216,8 +1237,8 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Tales of Destiny II (Disc 1-3)</td>
 	<td>SLUS-01355<br>SLUS-01367<br>SLUS-01368</td>
 	<td>Crash Bandicoot USA</td>
-	<td>Perfect</td>
-	<td>Also know as Tales of Eternia. SW-render value must be "true" to play it perfectly. If the value is "false", still playable but there are some glitches.</td>
+	<td>Playable</td>
+	<td>Also know as Tales of Eternia. SW-render value must be "true" to play it perfectly. If the value is "false", still playable but there are some glitches. On second disc (SLUS-01367), game crashes VERY often on random encounters around Luishka village, Chat's hut and if player uses support fire in naval battle mini-game (happens when invading Balir's castle).</td>
 </tr>
 <tr>
 	<td>Tekken</td>
