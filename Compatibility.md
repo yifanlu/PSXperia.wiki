@@ -1208,7 +1208,7 @@ This is a list of games converted with PSXperia and their playability.
 <tr>
 	<td>Suikoden</td>
 	<td>SLUS-00292</td>
-	<td>Crash Bandicoot EU</td>
+	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
 	<td>Plays the first couple of seconds of audio track, then loops. Same problem with software rendering.</td>
 </tr>
