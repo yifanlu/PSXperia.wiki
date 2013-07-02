@@ -129,8 +129,8 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Breath of Fire IV</td>
 	<td>SLUS-01324</td>
 	<td>Crash Bandicoot USA</td>
-	<td>Perfect</td>
-	<td>Use Software Rendering</td>
+	<td>Playable</td>
+	<td>Use Software Rendering. If Ryu or Fou-Lu use meditation to transform into a dragon, game will crash. This is problematic at the end of chapter 2 where Ryu is automatically forced to transform, rending the game impossible to finish unless exporting another save...</td>
 </tr>
 <tr>
 	<td>Broken Sword: The Shadow of the Templars</td>
@@ -1245,7 +1245,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLUS-01355<br>SLUS-01367<br>SLUS-01368</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
-	<td>Also know as Tales of Eternia. SW-render value must be "true" to play it perfectly. If the value is "false", still playable but there are some glitches. On second disc (SLUS-01367), game crashes VERY often on random encounters around Luishka village, Chat's hut and if player uses support fire in naval battle mini-game (happens when invading Balir's castle).</td>
+	<td>Also know as Tales of Eternia. SW-render value must be "true" to play it perfectly. If the value is "false", still playable but there are some glitches. On second disc (SLUS-01367), game crashes VERY often on random encounters around Luishka village, Chat's hut and if player uses support fire in naval battle mini-game (it happens when invading Balir's castle, though the mini-game is very winnable without support fire).</td>
 </tr>
 <tr>
 	<td>Tekken</td>
@@ -1406,7 +1406,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLES-02754</td>
 	<td>Crash Bandicoot EU</td>
 	<td>Playable</td>
-	<td>Some video glitches. Use software Rendering</td>
+	<td>Some glitches in most cutscenes but none that are gamebreaking. Using SW still remains optional as game runs very fine in HW mode.</td>
 <tr>
 <tr>
 	<td>Valkyrie Profile (Discs 1 & 2)</td>
