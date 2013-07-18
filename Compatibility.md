@@ -541,7 +541,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SCUS-94194</td>
 	<td>Crash Bandicoot EU</td>
 	<td>Perfect</td>
-	<td>BGM sometimes lose sync</td>
+	<td>BGM sometimes lose sync.</td>
 </tr>
 <tr>
 	<td>Gran Turismo</td>
@@ -791,7 +791,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLES-00528</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Playable</td>
-	<td>Slow on HW-Rendering. Working flawless with SW-Rendering and Frame-Skip, with slight graphical glitches.</td>
+	<td>Slow on HW-Rendering. Working flawless with SW-Rendering, with slight graphical glitches.</td>
 </tr>
 <tr>
 	<td>MegaMan 8</td>
@@ -937,7 +937,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLES-00653</td>
 	<td>Crash Bandicoot EU</td>
 	<td>Playable</td>
-	<td>flickering screens during battles</td>
+	<td>Flickering during battles.</td>
 </tr>
 <tr>
 	<td>Pong: The Next Level</td>
