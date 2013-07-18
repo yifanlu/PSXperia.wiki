@@ -485,7 +485,7 @@ This is a list of games converted with PSXperia and their playability.
 	<td>SLES-02083</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
-	<td>Working flawless with SW-Rendering and Frame-Skip. No sound during FMV cutscenes.</td>
+	<td>Working flawless with SW-Rendering. Glitchy sound during FMV cutscenes.</td>
 </tr>
 <tr>
 	<td>Final Fantasy IX(NTSC-U)</td>
