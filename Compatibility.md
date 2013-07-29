@@ -759,6 +759,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Use software rendering</td>
 </tr>
 <tr>
+	<td>Lunar 2: Eternal Blue</td>
+	<td>SLUS-01071</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Use software rendering</td>
+</tr>
+<tr>
 	<td>M&M's Shell Shocked</td>
 	<td>SLUS-01306</td>
 	<td>Crash Bandicoot USA</td>
@@ -1302,6 +1309,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot US</td>
 	<td>Broken</td>
 	<td>For some reason the game will automatically exit/close. After you select the character you want.</td>
+</tr>
+<tr>
+	<td>Tobal 2</td>
+	<td>SLPM-86033</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Use HW rendering</td>
 </tr>
 <tr>
 	<td>Tomba!</td>
