@@ -238,11 +238,11 @@ This is a list of games converted with PSXperia and their playability.
 	<td></td>
 </tr>
 <tr>
-	<td>Crash Bandicoot 3</td>
+	<td>Crash Bandicoot: Warped (or Crash Bandicoot 3)</td>
 	<td>SCUS-94244</td>
 	<td>Crash Bandicoot USA</td>
 	<td>Perfect</td>
-	<td>Use SW rendering to fix the Crash's shadow glitch.</td>
+	<td>Use SW rendering to fix the Crash's shadow glitch. Use also SW when fighting the boss N.Gin, otherwise game will crash after defeating it.</td>
 </tr>
 <tr>
 	<td>Crash Bash</td>
@@ -924,6 +924,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot EU</td>
 	<td>Perfect</td>
 	<td></td>
+</tr>
+<tr>
+	<td>Parasite Eve</td>
+	<td>SLUS-00662 and SLUS-00668</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Menu often gets impossible to read in combat mode because of graphical glitches. It happens in both HW and SW mode.</td>
 </tr>
 <tr>
 	<td>Persona 2 - Tsumi(Sin)</td>
