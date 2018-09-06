@@ -3,7 +3,7 @@ This is a list of games converted with PSXperia and their playability.
 ## Format
 **Game Name**: Try to keep the list alphabetized using the game name.
 
-**Title ID**: Find it here: http://www.sonyindex.com/, make sure you choose the right region. You can also have the same game name but different title ids if they're ripped from different regions.
+**Title ID**: Find it here: http://sonyindex.blogspot.com/p/sony-index.html, make sure you choose the right region. You can also have the same game name but different title ids if they're ripped from different regions.
 
 **Source APK**: The APK you used in PSXperia to extract the data. Include the game name and it's region. Like so: Cool Boarders 2 EUR or Crash Bandicoot USA.
 
@@ -40,6 +40,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td>Crash Bandicoot USA</td>
 	<td>Broken</td>
 	<td>Game freezes at language selection. Crashes at start with SW-Rendering.</td>
+</tr>
+<tr>
+	<td>Ace Combat 3 (USA)</td>
+	<td>SLUS-00972</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Broken</td>
+	<td>Game freezes at start selection. Crashes at start with SW-Rendering. USA tester: This and the PAL version don't seem to actually be freezing, controller doesn't seem to be working? </td>
 </tr>
 <tr>
 	<td>Alundra</td>
