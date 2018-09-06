@@ -961,6 +961,13 @@ This is a list of games converted with PSXperia and their playability.
 	<td></td>
 </tr>
 <tr>
+	<td>Power Rangers Lightspeed Rescue</td>
+	<td>SLUS-01114</td>
+	<td>Crash Bandicoot USA</td>
+	<td>Playable</td>
+	<td>Random sfx plays, but otherwise perfectly playable. Seems to get better? 
+</tr>
+<tr>
 	<td>PoyPoy</td>
 	<td>SLUS-00486</td>
 	<td>Crash Bandicoot EU</td>
